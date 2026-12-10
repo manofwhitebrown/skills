@@ -1,0 +1,1624 @@
+{
+ "parts": {
+  "biceps_long_head": {
+   "name": "Biceps brachii, long head",
+   "area": "upper arm",
+   "graves": {
+    "front": [
+     "biceps_brachii_caput_longum"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "biceps_short_head": {
+   "name": "Biceps brachii, short head",
+   "area": "upper arm",
+   "graves": {
+    "front": [
+     "biceps_brachii_caput_breve"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "triceps_long_head": {
+   "name": "Triceps brachii, long head",
+   "area": "upper arm",
+   "graves": {
+    "front": [
+     "triceps_brachii_caput_longum"
+    ],
+    "back": [
+     "triceps_brachii_caput_longum"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "triceps_lateral_head": {
+   "name": "Triceps brachii, lateral head",
+   "area": "upper arm",
+   "graves": {
+    "front": [
+     "triceps_brachii_caput_laterale"
+    ],
+    "back": [
+     "triceps_brachii_caput_laterale"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "triceps_medial_head": {
+   "name": "Triceps brachii, medial head",
+   "area": "upper arm",
+   "graves": {
+    "front": [],
+    "back": [
+     "triceps_brachii_caput_mediale"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": "Deep head; only the lower part shows near the elbow."
+  },
+  "anconeus": {
+   "name": "Anconeus",
+   "area": "elbow",
+   "graves": {
+    "front": [],
+    "back": [
+     "anconeus"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "brachioradialis": {
+   "name": "Brachioradialis",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "brachioradialis"
+    ],
+    "back": [
+     "brachioradialis"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "flexor_carpi_radialis": {
+   "name": "Flexor carpi radialis",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "flexor_carpi_radialis"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "palmaris_longus": {
+   "name": "Palmaris longus",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "palmaris_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": "Absent in some people."
+  },
+  "flexor_digitorum_superficialis": {
+   "name": "Flexor digitorum superficialis",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "flexor_digitorum_superficialis"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "flexor_carpi_ulnaris": {
+   "name": "Flexor carpi ulnaris",
+   "area": "forearm",
+   "graves": {
+    "front": [],
+    "back": [
+     "flexor_carpi_ulnaris"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "pronator_teres": {
+   "name": "Pronator teres",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "pronator_teres"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "pronator_quadratus": {
+   "name": "Pronator quadratus",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "pronator_quadratus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "extensor_carpi_radialis_longus": {
+   "name": "Extensor carpi radialis longus",
+   "area": "forearm",
+   "graves": {
+    "front": [
+     "extensor_carpi_radialis_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "extensor_digitorum": {
+   "name": "Extensor digitorum",
+   "area": "forearm",
+   "graves": {
+    "front": [],
+    "back": [
+     "extensor_digitorum"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "extensor_carpi_ulnaris": {
+   "name": "Extensor carpi ulnaris",
+   "area": "forearm",
+   "graves": {
+    "front": [],
+    "back": [
+     "extensor_carpi_ulnaris"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "delt_anterior": {
+   "name": "Deltoid, anterior part",
+   "area": "shoulder",
+   "graves": {
+    "front": [
+     "anterior_deltoid"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "anterior_deltoid"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "delt_lateral": {
+   "name": "Deltoid, lateral (middle) part",
+   "area": "shoulder",
+   "graves": {
+    "front": [
+     "lateral_deltoid"
+    ],
+    "back": [
+     "lateral_deltoid"
+    ]
+   },
+   "omm": {
+    "front": [
+     "lateral_deltoid"
+    ],
+    "back": [
+     "lateral_deltoid"
+    ]
+   },
+   "note": ""
+  },
+  "delt_posterior": {
+   "name": "Deltoid, posterior part",
+   "area": "shoulder",
+   "graves": {
+    "front": [],
+    "back": [
+     "posterior_deltoid"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "posterior_deltoid"
+    ]
+   },
+   "note": ""
+  },
+  "infraspinatus": {
+   "name": "Infraspinatus",
+   "area": "shoulder",
+   "graves": {
+    "front": [],
+    "back": [
+     "infraspinatus"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": "One of the four rotator cuff muscles."
+  },
+  "posterior_rotator_cuff": {
+   "name": "Infraspinatus + teres minor (drawn as one)",
+   "area": "shoulder",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "posterior_rotator_cuff"
+    ]
+   },
+   "note": "This drawing cannot separate the two muscles."
+  },
+  "pectoralis_major": {
+   "name": "Pectoralis major",
+   "area": "chest",
+   "graves": {
+    "front": [
+     "pectoralis_major"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "pectoralis_major"
+    ],
+    "back": []
+   },
+   "note": "Drawn as one shape: the clavicular and sternocostal heads cannot be shown separately."
+  },
+  "serratus_anterior": {
+   "name": "Serratus anterior",
+   "area": "ribcage",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "serratus_anterior"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "traps_upper": {
+   "name": "Trapezius, upper fibres",
+   "area": "back",
+   "graves": {
+    "front": [
+     "trapezius_upper"
+    ],
+    "back": [
+     "trapezius_upper"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "traps_middle": {
+   "name": "Trapezius, middle fibres",
+   "area": "back",
+   "graves": {
+    "front": [],
+    "back": [
+     "trapezius_middle"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "traps_lower": {
+   "name": "Trapezius, lower fibres",
+   "area": "back",
+   "graves": {
+    "front": [],
+    "back": [
+     "trapezius_lower"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "latissimus_dorsi": {
+   "name": "Latissimus dorsi",
+   "area": "back",
+   "graves": {
+    "front": [
+     "latissimus_dorsi"
+    ],
+    "back": [
+     "latissimus_dorsi"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "latissimus_dorsi"
+    ]
+   },
+   "note": ""
+  },
+  "erector_spinae": {
+   "name": "Erector spinae (group)",
+   "area": "back",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "erector_spinae"
+    ]
+   },
+   "note": "Group label: iliocostalis, longissimus and spinalis are not separated."
+  },
+  "sternocleidomastoid": {
+   "name": "Sternocleidomastoid",
+   "area": "neck",
+   "graves": {
+    "front": [
+     "sternocleidomastoid"
+    ],
+    "back": [
+     "sternocleidomastoid"
+    ]
+   },
+   "omm": {
+    "front": [
+     "sternocleidomastoid"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "platysma": {
+   "name": "Platysma",
+   "area": "neck",
+   "graves": {
+    "front": [
+     "platysma"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "rectus_abdominis": {
+   "name": "Rectus abdominis",
+   "area": "abdomen",
+   "graves": {
+    "front": [
+     "rectus_abdominis_1",
+     "rectus_abdominis_2",
+     "rectus_abdominis_3",
+     "rectus_abdominis_4"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "rectus_abdominis"
+    ],
+    "back": []
+   },
+   "note": "The 'six-pack' blocks are one muscle divided by tendinous intersections."
+  },
+  "external_oblique": {
+   "name": "External oblique",
+   "area": "abdomen",
+   "graves": {
+    "front": [
+     "external_oblique_1",
+     "external_oblique_2",
+     "external_oblique_3",
+     "external_oblique_4",
+     "external_oblique_5",
+     "external_oblique_6",
+     "external_oblique_7",
+     "external_oblique_8"
+    ],
+    "back": [
+     "external_oblique_1"
+    ]
+   },
+   "omm": {
+    "front": [
+     "external_oblique"
+    ],
+    "back": [
+     "external_oblique"
+    ]
+   },
+   "note": ""
+  },
+  "gluteus_maximus": {
+   "name": "Gluteus maximus",
+   "area": "hip",
+   "graves": {
+    "front": [],
+    "back": [
+     "gluteus_maximus"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "gluteus_maximus"
+    ]
+   },
+   "note": ""
+  },
+  "gluteus_medius": {
+   "name": "Gluteus medius",
+   "area": "hip",
+   "graves": {
+    "front": [
+     "gluteus_medius_2"
+    ],
+    "back": [
+     "gluteus_medius_1",
+     "gluteus_medius_2"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "gluteus_medius"
+    ]
+   },
+   "note": "Partly covered by gluteus maximus."
+  },
+  "tensor_fasciae_latae": {
+   "name": "Tensor fasciae latae",
+   "area": "hip",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "tensor_fasciae_latae"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "iliopsoas": {
+   "name": "Iliopsoas (iliacus + psoas major)",
+   "area": "hip",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "iliopsoas"
+    ],
+    "back": []
+   },
+   "note": "Drawn as one front strap; most of it lies deep in the pelvis."
+  },
+  "sartorius": {
+   "name": "Sartorius",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "sartoris"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "sartorius"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "gracilis": {
+   "name": "Gracilis",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "gracilis"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "adductor_longus": {
+   "name": "Adductor longus",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "adductor_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "pectineus": {
+   "name": "Pectineus",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "pectineus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "adductor_magnus": {
+   "name": "Adductor magnus",
+   "area": "thigh",
+   "graves": {
+    "front": [],
+    "back": [
+     "adductor_magnus"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "iliotibial_tract": {
+   "name": "Iliotibial tract (IT band)",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "iliotibial_tract"
+    ],
+    "back": [
+     "iliotibial_tract"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "iliotibial_tract"
+    ]
+   },
+   "note": "Fascia, not a muscle."
+  },
+  "rectus_femoris": {
+   "name": "Rectus femoris",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "rectus_femoris"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "rectus_femoris"
+    ],
+    "back": []
+   },
+   "note": "Crosses the hip and the knee."
+  },
+  "vastus_lateralis": {
+   "name": "Vastus lateralis",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "vastus_lateralis"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "vastus_lateralis"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "vastus_medialis": {
+   "name": "Vastus medialis",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "vastus_medialis"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "vastus_medialis"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "biceps_femoris": {
+   "name": "Biceps femoris",
+   "area": "thigh",
+   "graves": {
+    "front": [],
+    "back": [
+     "biceps_femoris"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "biceps_femoris"
+    ]
+   },
+   "note": "Long and short heads are not separated."
+  },
+  "semitendinosus": {
+   "name": "Semitendinosus",
+   "area": "thigh",
+   "graves": {
+    "front": [
+     "semitendinosus"
+    ],
+    "back": [
+     "semitendinosus"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "semimembranosus": {
+   "name": "Semimembranosus",
+   "area": "thigh",
+   "graves": {
+    "front": [],
+    "back": [
+     "semimembranosus_1",
+     "semimembranosus_2"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": "Deep to semitendinosus; drawn as two pieces."
+  },
+  "medial_hamstrings": {
+   "name": "Medial hamstrings (semitendinosus + semimembranosus)",
+   "area": "thigh",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "medial_hamstrings"
+    ]
+   },
+   "note": ""
+  },
+  "tibialis_anterior": {
+   "name": "Tibialis anterior",
+   "area": "lower leg",
+   "graves": {
+    "front": [
+     "tibialis_anterior"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "tibialis_anterior"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "fibularis_longus": {
+   "name": "Fibularis (peroneus) longus",
+   "area": "lower leg",
+   "graves": {
+    "front": [
+     "fibularis_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "fibularis_group": {
+   "name": "Fibularis (peroneal) group",
+   "area": "lower leg",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [
+     "fibularis_group"
+    ],
+    "back": []
+   },
+   "note": ""
+  },
+  "extensor_digitorum_longus": {
+   "name": "Extensor digitorum longus",
+   "area": "lower leg",
+   "graves": {
+    "front": [
+     "extensor_digitorum_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "extensor_hallucis_longus": {
+   "name": "Extensor hallucis longus",
+   "area": "lower leg",
+   "graves": {
+    "front": [
+     "extensor_hallucis_longus"
+    ],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": []
+   },
+   "note": ""
+  },
+  "gastrocnemius": {
+   "name": "Gastrocnemius",
+   "area": "calf",
+   "graves": {
+    "front": [
+     "gastrocnemius"
+    ],
+    "back": [
+     "gastrocnemius"
+    ]
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "gastrocnemius"
+    ]
+   },
+   "note": "Crosses the knee and the ankle."
+  },
+  "gastrocnemius_lateral_head": {
+   "name": "Gastrocnemius, lateral head",
+   "area": "calf",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "gastrocnemius"
+    ]
+   },
+   "note": ""
+  },
+  "gastrocnemius_medial_head": {
+   "name": "Gastrocnemius, medial head",
+   "area": "calf",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "gastrocnemius"
+    ]
+   },
+   "note": ""
+  },
+  "soleus": {
+   "name": "Soleus",
+   "area": "calf",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "soleus"
+    ]
+   },
+   "note": "Lies deep to the gastrocnemius; only its sides show from behind."
+  },
+  "achilles": {
+   "name": "Achilles tendon",
+   "area": "ankle",
+   "graves": {
+    "front": [],
+    "back": []
+   },
+   "omm": {
+    "front": [],
+    "back": [
+     "achilles_tendon"
+    ]
+   },
+   "note": "Tendon, not a muscle."
+  }
+ },
+ "omm_subs": {
+  "gastrocnemius_lateral_head": "lateral_head",
+  "gastrocnemius_medial_head": "medial_head"
+ },
+ "omm_exclude_subs": {
+  "gastrocnemius": [
+   "lateral_head",
+   "medial_head"
+  ]
+ },
+ "groups": {
+  "biceps": {
+   "parts": [
+    "biceps_long_head",
+    "biceps_short_head"
+   ],
+   "omm": {
+    "front": [
+     "biceps_brachii"
+    ],
+    "back": []
+   },
+   "name": "Biceps brachii",
+   "also_undrawable": [
+    "brachialis"
+   ]
+  },
+  "triceps": {
+   "parts": [
+    "triceps_long_head",
+    "triceps_lateral_head",
+    "triceps_medial_head"
+   ],
+   "omm": {
+    "front": [],
+    "back": [
+     "triceps_brachii"
+    ]
+   },
+   "name": "Triceps brachii",
+   "also_undrawable": []
+  },
+  "shoulders": {
+   "parts": [
+    "delt_anterior",
+    "delt_lateral",
+    "delt_posterior"
+   ],
+   "omm": null,
+   "name": "Deltoid",
+   "also_undrawable": [
+    "rotator_cuff_tendons"
+   ]
+  },
+  "chest": {
+   "parts": [
+    "pectoralis_major"
+   ],
+   "omm": null,
+   "name": "Chest",
+   "also_undrawable": []
+  },
+  "traps": {
+   "parts": [
+    "traps_upper",
+    "traps_middle",
+    "traps_lower"
+   ],
+   "omm": {
+    "front": [
+     "trapezius"
+    ],
+    "back": [
+     "trapezius"
+    ]
+   },
+   "name": "Trapezius",
+   "also_undrawable": [
+    "rhomboids",
+    "levator_scapulae"
+   ]
+  },
+  "lats": {
+   "parts": [
+    "latissimus_dorsi"
+   ],
+   "omm": null,
+   "name": "Lats",
+   "also_undrawable": []
+  },
+  "back": {
+   "parts": [
+    "latissimus_dorsi",
+    "traps_upper",
+    "traps_middle",
+    "traps_lower",
+    "infraspinatus",
+    "erector_spinae"
+   ],
+   "omm": null,
+   "name": "Back",
+   "also_undrawable": [
+    "rhomboids",
+    "teres_major"
+   ]
+  },
+  "rotator_cuff": {
+   "parts": [
+    "infraspinatus"
+   ],
+   "omm": null,
+   "name": "Rotator cuff",
+   "also_undrawable": [
+    "supraspinatus",
+    "teres_minor",
+    "subscapularis"
+   ]
+  },
+  "forearm_flexors": {
+   "parts": [
+    "flexor_carpi_radialis",
+    "palmaris_longus",
+    "flexor_digitorum_superficialis",
+    "flexor_carpi_ulnaris",
+    "pronator_teres"
+   ],
+   "omm": {
+    "front": [
+     "forearm_flexors"
+    ],
+    "back": []
+   },
+   "name": "Forearm flexors",
+   "also_undrawable": []
+  },
+  "forearm_extensors": {
+   "parts": [
+    "extensor_carpi_radialis_longus",
+    "extensor_digitorum",
+    "extensor_carpi_ulnaris"
+   ],
+   "omm": {
+    "front": [],
+    "back": [
+     "forearm_extensors"
+    ]
+   },
+   "name": "Forearm extensors",
+   "also_undrawable": []
+  },
+  "forearms": {
+   "parts": [
+    "flexor_carpi_radialis",
+    "palmaris_longus",
+    "flexor_digitorum_superficialis",
+    "flexor_carpi_ulnaris",
+    "pronator_teres",
+    "extensor_carpi_radialis_longus",
+    "extensor_digitorum",
+    "extensor_carpi_ulnaris",
+    "brachioradialis"
+   ],
+   "omm": {
+    "front": [
+     "forearm_flexors"
+    ],
+    "back": [
+     "forearm_extensors"
+    ]
+   },
+   "name": "Forearm",
+   "also_undrawable": []
+  },
+  "abs": {
+   "parts": [
+    "rectus_abdominis"
+   ],
+   "omm": null,
+   "name": "Abs",
+   "also_undrawable": []
+  },
+  "obliques": {
+   "parts": [
+    "external_oblique"
+   ],
+   "omm": null,
+   "name": "Obliques",
+   "also_undrawable": []
+  },
+  "core": {
+   "parts": [
+    "rectus_abdominis",
+    "external_oblique",
+    "serratus_anterior"
+   ],
+   "omm": null,
+   "name": "Core",
+   "also_undrawable": [
+    "transversus_abdominis",
+    "internal_oblique"
+   ]
+  },
+  "glutes": {
+   "parts": [
+    "gluteus_maximus",
+    "gluteus_medius"
+   ],
+   "omm": null,
+   "name": "Glutes",
+   "also_undrawable": [
+    "gluteus_minimus"
+   ]
+  },
+  "adductors": {
+   "parts": [
+    "adductor_longus",
+    "gracilis",
+    "pectineus",
+    "adductor_magnus"
+   ],
+   "omm": {
+    "front": [
+     "hip_adductors"
+    ],
+    "back": [
+     "hip_adductors"
+    ]
+   },
+   "name": "Hip adductors",
+   "also_undrawable": []
+  },
+  "quads": {
+   "parts": [
+    "rectus_femoris",
+    "vastus_lateralis",
+    "vastus_medialis"
+   ],
+   "omm": null,
+   "name": "Quadriceps",
+   "also_undrawable": [
+    "vastus_intermedius"
+   ]
+  },
+  "hamstrings": {
+   "parts": [
+    "biceps_femoris",
+    "semitendinosus",
+    "semimembranosus"
+   ],
+   "omm": {
+    "front": [],
+    "back": [
+     "biceps_femoris",
+     "medial_hamstrings"
+    ]
+   },
+   "name": "Hamstrings",
+   "also_undrawable": []
+  },
+  "calves": {
+   "parts": [
+    "gastrocnemius",
+    "soleus",
+    "achilles"
+   ],
+   "omm": null,
+   "name": "Calf",
+   "also_undrawable": []
+  },
+  "calf_muscles": {
+   "parts": [
+    "gastrocnemius_lateral_head",
+    "gastrocnemius_medial_head",
+    "soleus"
+   ],
+   "omm": null,
+   "name": "Calf muscles",
+   "also_undrawable": []
+  },
+  "shins": {
+   "parts": [
+    "tibialis_anterior",
+    "fibularis_longus",
+    "extensor_digitorum_longus",
+    "extensor_hallucis_longus"
+   ],
+   "omm": null,
+   "name": "Shin",
+   "also_undrawable": []
+  },
+  "hip_flexors": {
+   "parts": [
+    "iliopsoas",
+    "rectus_femoris",
+    "sartorius",
+    "tensor_fasciae_latae"
+   ],
+   "omm": null,
+   "name": "Hip flexors",
+   "also_undrawable": []
+  },
+  "neck": {
+   "parts": [
+    "sternocleidomastoid",
+    "platysma"
+   ],
+   "omm": null,
+   "name": "Neck",
+   "also_undrawable": []
+  },
+  "serratus": {
+   "parts": [
+    "serratus_anterior"
+   ],
+   "omm": null,
+   "name": "Serratus anterior",
+   "also_undrawable": []
+  }
+ },
+ "aliases": {
+  "biceps": "biceps",
+  "bicep": "biceps",
+  "biceps_brachii": "biceps",
+  "triceps": "triceps",
+  "tricep": "triceps",
+  "triceps_brachii": "triceps",
+  "delts": "shoulders",
+  "deltoids": "shoulders",
+  "deltoid": "shoulders",
+  "shoulder": "shoulders",
+  "front_delts": "delt_anterior",
+  "rear_delts": "delt_posterior",
+  "anterior_deltoid": "delt_anterior",
+  "lateral_deltoid": "delt_lateral",
+  "posterior_deltoid": "delt_posterior",
+  "middle_deltoid": "delt_lateral",
+  "chest": "chest",
+  "pecs": "chest",
+  "pec_major": "chest",
+  "chest_clavicular": "pectoralis_major",
+  "chest_sternal": "pectoralis_major",
+  "pectoralis": "pectoralis_major",
+  "trapezius": "traps",
+  "upper_traps": "traps_upper",
+  "middle_traps": "traps_middle",
+  "lower_traps": "traps_lower",
+  "latissimus": "lats",
+  "latissimus_dorsi": "latissimus_dorsi",
+  "lat": "lats",
+  "back": "back",
+  "upper_back": "back",
+  "lower_back": "erector_spinae",
+  "lumbar": "erector_spinae",
+  "spinal_erectors": "erector_spinae",
+  "erectors": "erector_spinae",
+  "rotator_cuff": "rotator_cuff",
+  "rotator_cuff_muscles": "rotator_cuff",
+  "forearm": "forearms",
+  "wrist_flexors": "forearm_flexors",
+  "wrist_extensors": "forearm_extensors",
+  "abs": "abs",
+  "ab": "abs",
+  "abdominals": "abs",
+  "six_pack": "abs",
+  "rectus_abdominis": "rectus_abdominis",
+  "core": "core",
+  "oblique": "obliques",
+  "external_obliques": "obliques",
+  "serratus_anterior": "serratus",
+  "sternocleidomastoid": "sternocleidomastoid",
+  "scm": "sternocleidomastoid",
+  "glutes": "glutes",
+  "gluteal": "glutes",
+  "gluteals": "glutes",
+  "glute_max": "gluteus_maximus",
+  "glute_med": "gluteus_medius",
+  "hip_adductors": "adductors",
+  "adductor": "adductors",
+  "inner_thigh": "adductors",
+  "groin": "adductors",
+  "hip_flexor": "hip_flexors",
+  "psoas": "iliopsoas",
+  "iliacus": "iliopsoas",
+  "tfl": "tensor_fasciae_latae",
+  "quadriceps": "quads",
+  "quad": "quads",
+  "thigh": "quads",
+  "hamstring": "hamstrings",
+  "calf": "calves",
+  "gastrocnemius_muscle": "gastrocnemius",
+  "achilles_tendon": "achilles",
+  "shin": "shins",
+  "tibialis": "tibialis_anterior",
+  "peroneals": "fibularis_group",
+  "peroneus_longus": "fibularis_longus",
+  "sartoris": "sartorius",
+  "it_band": "iliotibial_tract",
+  "long_head_biceps": "biceps_long_head",
+  "short_head_biceps": "biceps_short_head",
+  "long_head": "triceps_long_head",
+  "lateral_head": "triceps_lateral_head",
+  "medial_head": "triceps_medial_head",
+  "gastrocnemius_lateral": "gastrocnemius_lateral_head",
+  "gastrocnemius_medial": "gastrocnemius_medial_head",
+  "pronator": "pronator_teres",
+  "elbow": "elbow",
+  "knee": "knee",
+  "hip": "hip",
+  "ankle": "ankle",
+  "glenohumeral": "shoulder_joint",
+  "shoulder_joint": "shoulder_joint",
+  "glenohumeral_joint": "shoulder_joint"
+ },
+ "undrawable": {
+  "brachialis": {
+   "name": "Brachialis",
+   "why": "deep to the biceps; its visible strip is not reliably identifiable in either drawing",
+   "context": [
+    "biceps",
+    "brachioradialis"
+   ]
+  },
+  "supraspinatus": {
+   "name": "Supraspinatus",
+   "why": "deep to trapezius and deltoid",
+   "context": [
+    "rotator_cuff",
+    "traps"
+   ]
+  },
+  "subscapularis": {
+   "name": "Subscapularis",
+   "why": "lies on the front of the scapula under the ribcage, not visible from outside",
+   "context": [
+    "rotator_cuff"
+   ]
+  },
+  "teres_minor": {
+   "name": "Teres minor",
+   "why": "sits under the posterior deltoid and is merged with infraspinatus in these drawings",
+   "context": [
+    "rotator_cuff"
+   ]
+  },
+  "teres_major": {
+   "name": "Teres major",
+   "why": "no separate shape in the atlas",
+   "context": [
+    "lats",
+    "rotator_cuff"
+   ]
+  },
+  "rhomboids": {
+   "name": "Rhomboid major and minor",
+   "why": "deep to the trapezius",
+   "context": [
+    "traps",
+    "back"
+   ]
+  },
+  "levator_scapulae": {
+   "name": "Levator scapulae",
+   "why": "deep to the trapezius",
+   "context": [
+    "traps",
+    "neck"
+   ]
+  },
+  "coracobrachialis": {
+   "name": "Coracobrachialis",
+   "why": "deep to the biceps and pectoralis major",
+   "context": [
+    "biceps",
+    "chest"
+   ]
+  },
+  "pectoralis_minor": {
+   "name": "Pectoralis minor",
+   "why": "deep to pectoralis major",
+   "context": [
+    "chest"
+   ]
+  },
+  "vastus_intermedius": {
+   "name": "Vastus intermedius",
+   "why": "deep to rectus femoris",
+   "context": [
+    "quads"
+   ]
+  },
+  "gluteus_minimus": {
+   "name": "Gluteus minimus",
+   "why": "deep to gluteus medius",
+   "context": [
+    "glutes"
+   ]
+  },
+  "piriformis": {
+   "name": "Piriformis",
+   "why": "deep to gluteus maximus",
+   "context": [
+    "glutes"
+   ]
+  },
+  "transversus_abdominis": {
+   "name": "Transversus abdominis",
+   "why": "deepest abdominal layer",
+   "context": [
+    "abs",
+    "obliques"
+   ]
+  },
+  "internal_oblique": {
+   "name": "Internal oblique",
+   "why": "deep to external oblique",
+   "context": [
+    "obliques"
+   ]
+  },
+  "quadratus_lumborum": {
+   "name": "Quadratus lumborum",
+   "why": "deep in the lower back",
+   "context": [
+    "erector_spinae"
+   ]
+  },
+  "multifidus": {
+   "name": "Multifidus",
+   "why": "deep spinal muscle",
+   "context": [
+    "erector_spinae"
+   ]
+  },
+  "diaphragm": {
+   "name": "Diaphragm",
+   "why": "internal",
+   "context": [
+    "core"
+   ]
+  },
+  "pelvic_floor": {
+   "name": "Pelvic floor muscles",
+   "why": "internal",
+   "context": [
+    "core"
+   ]
+  },
+  "tibialis_posterior": {
+   "name": "Tibialis posterior",
+   "why": "deep in the calf",
+   "context": [
+    "calves",
+    "shins"
+   ]
+  },
+  "popliteus": {
+   "name": "Popliteus",
+   "why": "deep behind the knee",
+   "context": [
+    "calves"
+   ]
+  },
+  "flexor_hallucis_longus": {
+   "name": "Flexor hallucis longus",
+   "why": "deep in the calf",
+   "context": [
+    "calves"
+   ]
+  },
+  "spine": {
+   "name": "Spine / vertebrae",
+   "why": "skeleton, not a muscle",
+   "context": [
+    "back"
+   ]
+  },
+  "bones": {
+   "name": "Bones",
+   "why": "the atlas is a muscle drawing",
+   "context": []
+  },
+  "acl": {
+   "name": "Cruciate ligaments (ACL/PCL)",
+   "why": "inside the knee joint",
+   "context": []
+  },
+  "ligaments": {
+   "name": "Ligaments",
+   "why": "not drawn in the atlas",
+   "context": []
+  },
+  "meniscus": {
+   "name": "Meniscus",
+   "why": "inside the knee joint",
+   "context": []
+  },
+  "rotator_cuff_tendons": {
+   "name": "Rotator cuff tendons",
+   "why": "deep around the shoulder joint",
+   "context": [
+    "rotator_cuff"
+   ]
+  },
+  "hands": {
+   "name": "Hand muscles",
+   "why": "too small and detailed to highlight individually",
+   "context": [
+    "forearms"
+   ]
+  },
+  "feet": {
+   "name": "Foot muscles / plantar fascia",
+   "why": "too small and detailed to highlight individually",
+   "context": [
+    "shins"
+   ]
+  },
+  "face": {
+   "name": "Facial muscles",
+   "why": "drawn but not individually named",
+   "context": []
+  }
+ },
+ "undrawable_aliases": {
+  "rhomboid": "rhomboids",
+  "rhomboid_major": "rhomboids",
+  "rhomboid_minor": "rhomboids",
+  "supra": "supraspinatus",
+  "subscap": "subscapularis",
+  "teres": "teres_major",
+  "lower_abs": "transversus_abdominis",
+  "tva": "transversus_abdominis",
+  "vastus_intermedius": "vastus_intermedius",
+  "glute_min": "gluteus_minimus",
+  "spinal_column": "spine",
+  "vertebrae": "spine",
+  "bone": "bones",
+  "skeleton": "bones",
+  "acl": "acl",
+  "anterior_cruciate_ligament": "acl",
+  "pcl": "acl",
+  "ligament": "ligaments",
+  "grip": "hands",
+  "hand": "hands",
+  "foot": "feet",
+  "plantar_fascia": "feet",
+  "deep_core": "transversus_abdominis",
+  "lumbar_spine": "spine",
+  "scapula": "bones",
+  "humerus": "bones",
+  "femur": "bones"
+ },
+ "joints": [
+  "shoulder_joint",
+  "elbow",
+  "knee",
+  "hip",
+  "ankle"
+ ]
+}

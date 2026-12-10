@@ -1,0 +1,311 @@
+{
+  "topic": "Achilles Tendon",
+  "kind": "tendon",
+  "region": "achilles",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Your Achilles tendon works like a spring. Here is how."
+    },
+    {
+      "type": "map",
+      "kicker": "Where is it?",
+      "title": "Back of the ankle",
+      "body": "It links your calf muscles to your heel bone, so every step, jump and sprint passes through it.",
+      "alt": "Back of the lower leg diagram with the Achilles tendon highlighted above the heel."
+    },
+    {
+      "type": "facts",
+      "kicker": "The basics",
+      "title": "Achilles at a glance",
+      "items": [
+        {
+          "label": "Connects",
+          "value": "Calf muscles (gastrocnemius and soleus) to the heel bone (calcaneus)"
+        },
+        {
+          "label": "Also called",
+          "value": "The calcaneal tendon"
+        },
+        {
+          "label": "Handles",
+          "value": "Several times your body weight when you run or jump"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "What it does",
+      "title": "Why it matters",
+      "points": [
+        {
+          "head": "Points the foot down",
+          "body": "Lets you push off the ground when walking, running and jumping."
+        },
+        {
+          "head": "Stores and returns energy",
+          "body": "It acts a bit like a spring, stretching then recoiling with each step."
+        },
+        {
+          "head": "Keeps you balanced",
+          "body": "It helps control your ankle when you stand on your toes."
+        }
+      ]
+    },
+    {
+      "type": "bigtext",
+      "kicker": "The spring",
+      "text": "Your Achilles works like a spring: it stores energy and gives it back with every step.",
+      "sub": "That is why it handles so much load."
+    },
+    {
+      "type": "myth",
+      "myth": "Tendons are just passive ropes.",
+      "fact": "Tendons are living tissue that adapt to the load you give them.",
+      "why": "Gradual, progressive loading helps them cope with more over time."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "It joins your calf muscles to your heel",
+        "It works like a spring in every step",
+        "Build up training load gradually"
+      ],
+      "cta": "Know a runner who thinks tendons are just cords? Send them this.",
+      "sources": "Kenhub; StatPearls"
+    }
+  ],
+  "caption": "Achilles tendon decoded in 6 slides.",
+  "hashtags": [
+    "anatomy",
+    "achilles",
+    "fitnessfacts"
+  ],
+  "brief": {
+    "audience": "Runners and lifters curious about tendons",
+    "problem": "Tendons are seen as passive cords",
+    "angle": "The Achilles as a spring that stores and returns energy",
+    "pillar": "biomechanics_explained",
+    "objective": "shares",
+    "hook_type": "hidden_mechanism",
+    "measurement": "Track shares per reach at 24h and 7d; compare only with other shares-objective posts",
+    "evidence": [
+      {
+        "claim": "The Achilles tendon joins gastrocnemius and soleus to the calcaneus and is also called the calcaneal tendon",
+        "slides": [
+          2,
+          3,
+          7
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The Achilles can carry loads several times body weight in running and jumping",
+        "slides": [
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The Achilles stores and returns elastic energy, acting like a spring in walking and running",
+        "slides": [
+          4,
+          5,
+          7
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The calf muscles and Achilles point the foot down (plantarflexion) to push off and to control the ankle on tiptoe",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Tendons are living tissue that adapt to the loads placed on them; gradual loading helps",
+        "slides": [
+          6,
+          7
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Your Achilles tendon works like a spring. Here is how.",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 5,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "The tendon behind your ankle takes several times your body weight.",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Tendons are not passive ropes. Here is what yours does.",
+        "type": "misconception",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Calf muscle to heel bone: follow the path of one tendon.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why does one tendon matter in every step you take?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 2,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand the Achilles tendon in seven slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Your calf and your heel are joined by one tendon.",
+        "type": "unexpected_connection",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name the tendon that joins calf to heel?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why does the back of the ankle take so much load?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "The Achilles has a second name: the calcaneal tendon.",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 4,
+          "relevance": 3
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

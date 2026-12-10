@@ -1,0 +1,441 @@
+{
+  "topic": "Quadriceps",
+  "kind": "muscle group",
+  "region": [
+    "quads"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Four muscles, one tendon. Meet the front of your thigh."
+    },
+    {
+      "type": "map",
+      "kicker": "Where is it?",
+      "title": "The front of the thigh",
+      "body": "The quadriceps covers the front and sides of the thigh and straightens the knee.",
+      "alt": "Front view of the thigh with the quadriceps muscles highlighted."
+    },
+    {
+      "type": "spotlight",
+      "kicker": "Zoom in",
+      "title": "Three you can see",
+      "labels": [
+        {
+          "label": "Rectus femoris",
+          "note": "Down the middle, also crosses the hip",
+          "part": "rectus_femoris"
+        },
+        {
+          "label": "Vastus lateralis",
+          "note": "The outer thigh",
+          "part": "vastus_lateralis"
+        },
+        {
+          "label": "Vastus medialis",
+          "note": "The teardrop above the knee",
+          "part": "vastus_medialis"
+        }
+      ],
+      "body": "The fourth, vastus intermedius, lies underneath rectus femoris.",
+      "alt": "Zoomed thigh diagram labelling rectus femoris, vastus lateralis and vastus medialis."
+    },
+    {
+      "type": "art",
+      "kicker": "Inside the muscle",
+      "title": "How rectus femoris is built",
+      "art_file": "art-kit-fibres.py",
+      "body": "Its fibres run diagonally into a central tendon, which packs more fibres into the space.",
+      "alt": "Schematic of rectus femoris fibres running diagonally into a central tendon."
+    },
+    {
+      "type": "facts",
+      "kicker": "The basics",
+      "title": "Quads at a glance",
+      "items": [
+        {
+          "label": "Parts",
+          "value": "Rectus femoris plus three vasti"
+        },
+        {
+          "label": "Attaches to",
+          "value": "The shinbone, through the kneecap and its tendons"
+        },
+        {
+          "label": "Nerve supply",
+          "value": "Femoral nerve"
+        },
+        {
+          "label": "Main job",
+          "value": "Straightens the knee"
+        }
+      ]
+    },
+    {
+      "type": "exercises",
+      "kicker": "Train it",
+      "title": "4 moves that work it",
+      "items": [
+        {
+          "name": "Goblet squat",
+          "cue": "Hold a weight at your chest and keep your torso upright.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Leg press",
+          "cue": "Control the lowering phase and keep your lower back on the pad.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Bulgarian split squat",
+          "cue": "Back foot on a bench, drop straight down.",
+          "tag": "Advanced"
+        },
+        {
+          "name": "Leg extension",
+          "cue": "Pause at the top and lower slowly.",
+          "tag": "Beginner"
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "kicker": "Fix your form",
+      "title": "Common squat mistakes",
+      "items": [
+        {
+          "wrong": "Knees caving inward",
+          "fix": "Push your knees out over your toes"
+        },
+        {
+          "wrong": "Heels lifting off the floor",
+          "fix": "Keep the whole foot planted and widen your stance"
+        },
+        {
+          "wrong": "Bouncing out of the bottom",
+          "fix": "Pause for a second, then drive up"
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "The quad is one big muscle.",
+      "fact": "It is four muscles, and only rectus femoris crosses the hip as well as the knee.",
+      "why": "That is why some hip flexor stretches also pull on the front of your thigh."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "Four muscles share one tendon at the knee",
+        "They all straighten the knee",
+        "Rectus femoris also helps lift the thigh"
+      ],
+      "cta": "Save this for your next leg day.",
+      "sources": "OpenStax Anatomy and Physiology; Kenhub"
+    }
+  ],
+  "caption": "Quadriceps decoded: four muscles, one tendon, and four moves to train them.",
+  "hashtags": [
+    "anatomy",
+    "quads",
+    "legday",
+    "fitnessfacts",
+    "bodydecoded"
+  ],
+  "brief": {
+    "audience": "Lifters who squat and want to know what the 'quads' actually are",
+    "problem": "'Quads' sounds like one muscle; it is four, and only one crosses the hip",
+    "angle": "Four muscles, one tendon, one kneecap",
+    "pillar": "anatomy_decoded",
+    "objective": "saves",
+    "hook_type": "unexpected_anatomy",
+    "measurement": "Track saves per reach at 24h and 7d; compare only with other saves-objective posts",
+    "evidence": [
+      {
+        "claim": "The quadriceps has four parts: rectus femoris and vastus lateralis, medialis and intermedius",
+        "slides": [
+          1,
+          2,
+          3,
+          5,
+          8
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Only rectus femoris crosses the hip as well as the knee, so it also helps lift the thigh",
+        "slides": [
+          3,
+          5,
+          8,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The quadriceps straightens the knee",
+        "slides": [
+          2,
+          5,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The four muscles share one quadriceps tendon, attaching to the tibia through the kneecap and patellar tendon",
+        "slides": [
+          1,
+          5,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The femoral nerve supplies the quadriceps",
+        "slides": [
+          5
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Rectus femoris has diagonal fibres running into a central tendon (bipennate)",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Vastus intermedius lies underneath rectus femoris and cannot be shown on a surface drawing",
+        "slides": [
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Hip flexor stretches can also lengthen rectus femoris because it crosses the hip",
+        "slides": [
+          8
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Four muscles, one tendon. Meet the front of your thigh.",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 4,
+          "specificity": 5,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Your quads are four muscles, and only one crosses the hip.",
+        "type": "misconception",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why do hip flexor stretches pull on your thigh?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Rectus femoris vs the vasti: what is different?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What actually straightens your knee?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Inside rectus femoris: how fibres pack into a tendon.",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand your quads in nine slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One tendon. One kneecap. Four muscles.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name all four quadriceps muscles?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One muscle links your hip and your knee.",
+        "type": "unexpected_connection",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "topic": "Glutes",
+  "kind": "muscle group",
+  "region": [
+    "gluteus_maximus",
+    "gluteus_medius"
+  ],
+  "view": "back",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Your glutes are three muscles, not one. Which one do you train?"
+    },
+    {
+      "type": "map",
+      "kicker": "Where are they?",
+      "title": "The back of the hip",
+      "body": "Gluteus maximus forms the bulk. Gluteus medius sits higher and to the side, partly under it.",
+      "alt": "Back view of the hip with gluteus maximus and gluteus medius highlighted."
+    },
+    {
+      "type": "spotlight",
+      "kicker": "Zoom in",
+      "title": "Maximus and medius",
+      "labels": [
+        {
+          "label": "Gluteus maximus",
+          "note": "The biggest, most surface-level glute",
+          "part": "gluteus_maximus"
+        },
+        {
+          "label": "Gluteus medius",
+          "note": "Upper outer hip, keeps the pelvis level",
+          "part": "gluteus_medius"
+        }
+      ],
+      "body": "A third muscle, gluteus minimus, lies deeper and cannot be shown on a surface drawing.",
+      "alt": "Zoomed back-of-hip diagram labelling gluteus maximus and gluteus medius; minimus is not shown."
+    },
+    {
+      "type": "facts",
+      "kicker": "The basics",
+      "title": "Glutes at a glance",
+      "items": [
+        {
+          "label": "Parts",
+          "value": "Maximus, medius and minimus"
+        },
+        {
+          "label": "Maximus starts at",
+          "value": "The back of the pelvis and the sacrum"
+        },
+        {
+          "label": "Maximus attaches to",
+          "value": "The femur and the IT band"
+        },
+        {
+          "label": "Nerves",
+          "value": "Inferior gluteal (maximus), superior gluteal (medius, minimus)"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "What they do",
+      "title": "Three big jobs",
+      "points": [
+        {
+          "head": "Straighten the hip",
+          "body": "Standing up from a chair, climbing stairs and sprinting all lean on gluteus maximus."
+        },
+        {
+          "head": "Keep your pelvis level",
+          "body": "When you stand on one leg, gluteus medius stops the opposite hip from dropping."
+        },
+        {
+          "head": "Turn the thigh outward",
+          "body": "Gluteus maximus rotates the leg outward, like opening a gate with your knee."
+        }
+      ]
+    },
+    {
+      "type": "exercises",
+      "kicker": "Train them",
+      "title": "4 moves that work them",
+      "items": [
+        {
+          "name": "Hip thrust",
+          "cue": "Upper back on a bench, drive your hips up and pause at the top.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Romanian deadlift",
+          "cue": "Push your hips back with soft knees, feel the stretch behind you.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Step-up",
+          "cue": "Lean slightly forward and push through the whole foot of the working leg.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Side-lying leg raise",
+          "cue": "Keep your hips stacked and lift the top leg slowly. Targets gluteus medius.",
+          "tag": "Beginner"
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "kicker": "Fix your form",
+      "title": "Common glute mistakes",
+      "items": [
+        {
+          "wrong": "Arching your lower back at the top of a thrust",
+          "fix": "Ribs down, finish by squeezing at the hips"
+        },
+        {
+          "wrong": "Knees caving in during squats",
+          "fix": "Push your knees out in line with your toes"
+        },
+        {
+          "wrong": "Rushing reps with momentum",
+          "fix": "Pause at the top and lower slowly"
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "Your glutes are one big muscle.",
+      "fact": "There are three: maximus, medius and minimus, each with a different job.",
+      "why": "Medius and minimus sit on the side of the hip and help control your pelvis as you walk."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "Glutes are three muscles with different jobs",
+        "Maximus extends the hip, medius steadies the pelvis",
+        "Train the hip in more than one direction"
+      ],
+      "cta": "Send this to a friend who thinks glutes are one muscle.",
+      "sources": "OpenStax Anatomy and Physiology; Kenhub"
+    }
+  ],
+  "caption": "Glutes decoded: three muscles, three jobs, and four moves to train them. Save this for your next leg day.",
+  "hashtags": [
+    "anatomy",
+    "glutes",
+    "legday",
+    "fitnessfacts",
+    "bodydecoded"
+  ],
+  "brief": {
+    "audience": "Beginners and gym-goers training hips and legs",
+    "problem": "Glutes are treated as one muscle and one job",
+    "angle": "Three gluteal muscles with different jobs",
+    "pillar": "anatomy_decoded",
+    "objective": "shares",
+    "hook_type": "unexpected_anatomy",
+    "measurement": "Track shares per reach at 24h and 7d; compare only with other shares-objective posts",
+    "evidence": [
+      {
+        "claim": "The gluteal group has three muscles: gluteus maximus, medius and minimus",
+        "slides": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Gluteus maximus starts on the back of the pelvis and sacrum and attaches to the femur and the iliotibial tract",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The inferior gluteal nerve supplies maximus; the superior gluteal nerve supplies medius and minimus",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Gluteus maximus extends the hip, as in stairs, sprinting and rising from a chair",
+        "slides": [
+          5,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Gluteus medius stabilises the pelvis in single-leg stance, preventing the opposite hip from dropping",
+        "slides": [
+          3,
+          5,
+          8,
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Gluteus maximus laterally rotates the thigh",
+        "slides": [
+          5
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Gluteus minimus lies deep to medius and cannot be shown on a surface drawing",
+        "slides": [
+          3,
+          8
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Your glutes are three muscles, not one. Which one do you train?",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 5,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Glutes are not one muscle. Meet maximus, medius and minimus.",
+        "type": "misconception",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Which glute keeps your pelvis level when you walk?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Maximus vs medius: who does what?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Why does your hip drop when you stand on one leg?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What is happening at the back of your hip?",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 2,
+          "curiosity": 3,
+          "specificity": 2,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One hip. Three muscles. Three jobs.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand your glutes in nine slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name all three glute muscles?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One glute muscle lies hidden under the others.",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

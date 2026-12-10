@@ -1,0 +1,362 @@
+{
+  "topic": "Rotator Cuff",
+  "kind": "muscle group",
+  "region": [
+    "rotator cuff"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Four small muscles keep your shoulder in its socket."
+    },
+    {
+      "type": "map",
+      "kicker": "Where is it?",
+      "title": "Around the shoulder blade",
+      "body": "Supraspinatus sits on top of the blade, infraspinatus and teres minor behind it. Subscapularis lies on the front face of the blade, so here it is lit through the bone.",
+      "alt": "Back view of the right shoulder with the skeleton, the shoulder blade and all four rotator cuff muscles lit in lime; subscapularis lies on the front of the blade."
+    },
+    {
+      "type": "points",
+      "kicker": "The four",
+      "title": "Meet the rotator cuff",
+      "points": [
+        {
+          "head": "Supraspinatus",
+          "body": "Sits above the spine of the shoulder blade and helps lift the arm out to the side."
+        },
+        {
+          "head": "Infraspinatus and teres minor",
+          "body": "Sit below the spine and turn the arm outward."
+        },
+        {
+          "head": "Subscapularis",
+          "body": "Sits on the front of the shoulder blade and turns the arm inward."
+        }
+      ]
+    },
+    {
+      "type": "art",
+      "kicker": "Simple diagram",
+      "title": "Supraspinatus: start to finish",
+      "art_file": "art-kit-supraspinatus.py",
+      "body": "Schematic only: the muscle runs from the shoulder blade to the top of the upper arm bone.",
+      "alt": "Schematic of supraspinatus running from the shoulder blade to the top of the upper arm bone."
+    },
+    {
+      "type": "bigtext",
+      "kicker": "The job",
+      "text": "Four small muscles. One job: keep the ball centred in the socket.",
+      "sub": "They steady the joint so the big muscles can move the arm."
+    },
+    {
+      "type": "art",
+      "kicker": "In motion",
+      "title": "Helping the arm rise",
+      "art_file": "art-kit-arm-raise.py",
+      "body": "The deltoid does the heavy lifting. The cuff keeps the ball centred in the socket as the arm moves.",
+      "alt": "Simplified side-on diagram of an arm lifting out to the side, from hanging to raised."
+    },
+    {
+      "type": "exercises",
+      "kicker": "Train it",
+      "title": "4 moves for a healthy cuff",
+      "items": [
+        {
+          "name": "Band external rotation",
+          "cue": "Elbow tucked at your side, rotate the forearm outward slowly.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Side-lying external rotation",
+          "cue": "Light dumbbell, keep the elbow glued to your ribs.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Face pull",
+          "cue": "Pull towards your face with elbows high, squeeze the back of the shoulders.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Scaption raise",
+          "cue": "Lift arms at a diagonal in front of you, thumbs up, no shrugging.",
+          "tag": "Beginner"
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "kicker": "Fix your form",
+      "title": "Common shoulder mistakes",
+      "items": [
+        {
+          "wrong": "Going too heavy on rotation work",
+          "fix": "Use light weight and slow, controlled reps"
+        },
+        {
+          "wrong": "Shrugging up during raises",
+          "fix": "Keep your shoulders down and away from your ears"
+        },
+        {
+          "wrong": "Jumping straight into overhead work",
+          "fix": "Warm up first with light band work"
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "The rotator cuff is one muscle.",
+      "fact": "It is four muscles whose tendons wrap around the shoulder joint.",
+      "why": "Together they hold the ball of the upper arm bone in its socket."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "Four muscles, one job: steady the shoulder",
+        "Three sit behind the blade; subscapularis sits in front",
+        "Light, slow strengthening beats heavy and rushed"
+      ],
+      "cta": "Next in the series: the deltoid. Follow so you do not miss it.",
+      "sources": "OpenStax Anatomy and Physiology; Kenhub. Not medical advice."
+    }
+  ],
+  "caption": "Rotator cuff decoded: four small muscles, one big job. Swipe to see how they work and how to train them.",
+  "hashtags": [
+    "anatomy",
+    "rotatorcuff",
+    "shoulderhealth",
+    "fitnessfacts",
+    "bodydecoded"
+  ],
+  "brief": {
+    "audience": "Gym-goers who press and want to understand shoulder anatomy",
+    "problem": "Rotator cuff is named often, rarely explained",
+    "angle": "Four small muscles that steady the joint",
+    "pillar": "anatomy_decoded",
+    "objective": "follows",
+    "hook_type": "unexpected_anatomy",
+    "measurement": "Track follows per reach at 24h and 7d; compare only with other follows-objective posts",
+    "evidence": [
+      {
+        "claim": "The rotator cuff is four muscles: supraspinatus, infraspinatus, teres minor and subscapularis",
+        "slides": [
+          1,
+          3,
+          9,
+          10
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Supraspinatus runs from the supraspinous fossa to the greater tubercle of the humerus and helps lift the arm out to the side",
+        "slides": [
+          3,
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Infraspinatus and teres minor lie below the spine of the scapula and rotate the arm outward",
+        "slides": [
+          2,
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Subscapularis lies on the front of the scapula and rotates the arm inward",
+        "slides": [
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The cuff keeps the humeral head centred in the socket while the deltoid does the main lifting",
+        "slides": [
+          1,
+          5,
+          6,
+          9,
+          10
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Four small muscles keep your shoulder in its socket.",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "The rotator cuff is not one muscle.",
+        "type": "misconception",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What keeps the ball of your arm bone in its socket?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Supraspinatus, infraspinatus, teres minor, subscapularis: who does what?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why can a surface drawing show only one cuff muscle?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "How the cuff steadies the shoulder as you lift.",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand the rotator cuff in ten slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Four muscles, one job.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 2,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name all four rotator cuff muscles?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Your deltoid lifts the arm. Something else keeps it centred.",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 5,
+          "specificity": 3,
+          "relevance": 4
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

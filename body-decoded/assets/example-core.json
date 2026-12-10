@@ -1,0 +1,409 @@
+{
+  "topic": "Core Muscles",
+  "kind": "muscle group",
+  "region": [
+    "abs",
+    "obliques",
+    "serratus"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Your six-pack is not six muscles. What is it?"
+    },
+    {
+      "type": "map",
+      "kicker": "Where is it?",
+      "title": "Front of the trunk",
+      "body": "The abs run down the middle, the obliques wrap the sides, and the serratus fans over the ribs.",
+      "alt": "Front of the trunk with the abs, obliques and serratus highlighted on the body diagram."
+    },
+    {
+      "type": "spotlight",
+      "kicker": "Zoom in",
+      "title": "Three layers you can see",
+      "labels": [
+        {
+          "label": "Rectus abdominis",
+          "note": "The six-pack muscle",
+          "part": "rectus_abdominis"
+        },
+        {
+          "label": "External oblique",
+          "note": "Wraps the side of the trunk",
+          "part": "external_oblique"
+        },
+        {
+          "label": "Serratus anterior",
+          "note": "Finger-like slips over the ribs",
+          "part": "serratus_anterior"
+        }
+      ],
+      "body": "Deeper layers such as transversus abdominis cannot be shown on a surface drawing.",
+      "alt": "Zoomed trunk diagram labelling rectus abdominis, external oblique and serratus anterior."
+    },
+    {
+      "type": "facts",
+      "kicker": "The basics",
+      "title": "Rectus abdominis at a glance",
+      "items": [
+        {
+          "label": "Starts at",
+          "value": "The pubic bone"
+        },
+        {
+          "label": "Attaches to",
+          "value": "The lower ribs and the breastbone"
+        },
+        {
+          "label": "Main job",
+          "value": "Bends the trunk forward and resists arching"
+        },
+        {
+          "label": "Nerve supply",
+          "value": "Lower intercostal nerves"
+        }
+      ]
+    },
+    {
+      "type": "exercises",
+      "kicker": "Train it",
+      "title": "4 moves for the core",
+      "items": [
+        {
+          "name": "Dead bug",
+          "cue": "Lower back stays flat while opposite arm and leg reach out.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Plank",
+          "cue": "Ribs down, glutes tight, a straight line from head to heels.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Cable crunch",
+          "cue": "Curl your ribs towards your hips, not your elbows to your knees.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Pallof press",
+          "cue": "Resist the cable pulling you sideways. Works the obliques.",
+          "tag": "Advanced"
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "kicker": "Fix your form",
+      "title": "Common core mistakes",
+      "items": [
+        {
+          "wrong": "Pulling on your neck during crunches",
+          "fix": "Hands light, eyes up, curl from the ribs"
+        },
+        {
+          "wrong": "Sagging lower back in a plank",
+          "fix": "Tuck your pelvis slightly and squeeze your glutes"
+        },
+        {
+          "wrong": "Holding your breath",
+          "fix": "Breathe steadily while you brace"
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "Your six-pack is six separate muscles.",
+      "fact": "It is a paired muscle, the rectus abdominis, crossed by bands of tendon.",
+      "why": "Those bands are what create the blocky look when body fat is low."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "The abs are one muscle with tendon bands",
+        "Obliques and serratus help twist and stabilise",
+        "Train bracing, not just crunching"
+      ],
+      "cta": "Save this before your next core session.",
+      "sources": "OpenStax Anatomy and Physiology; Kenhub"
+    }
+  ],
+  "caption": "Core decoded: one muscle behind the six-pack, plus the obliques and serratus. Save it for your next ab day.",
+  "hashtags": [
+    "anatomy",
+    "core",
+    "abs",
+    "fitnessfacts",
+    "bodydecoded"
+  ],
+  "brief": {
+    "audience": "Beginners confused by 'core' and 'abs' advice",
+    "problem": "'Core' is used loosely; the layers do different things",
+    "angle": "Core is layers, not a six-pack",
+    "pillar": "science_fundamentals",
+    "objective": "saves",
+    "hook_type": "misconception",
+    "measurement": "Track saves per reach at 24h and 7d; compare only with other saves-objective posts",
+    "evidence": [
+      {
+        "claim": "Rectus abdominis is a paired muscle whose tendinous intersections give the segmented six-pack look",
+        "slides": [
+          1,
+          3,
+          4,
+          7,
+          8
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Rectus abdominis starts at the pubic bone and attaches to the lower ribs (costal cartilages) and the breastbone region",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Rectus abdominis flexes the trunk and resists arching of the lower back",
+        "slides": [
+          4,
+          5
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Lower intercostal (thoracic) nerves supply rectus abdominis",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "External oblique wraps the side of the trunk and serratus anterior has finger-like slips over the ribs",
+        "slides": [
+          2,
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Transversus abdominis is a deeper layer that a surface drawing cannot show",
+        "slides": [
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The segmented look shows when body fat is low",
+        "slides": [
+          7
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Your six-pack is not six muscles. What is it?",
+        "type": "misconception",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 5,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Core is layers, not a six-pack.",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Rectus abdominis, obliques, serratus: who does what?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What does the word core actually mean?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Why is crunching only part of training your core?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand your core in eight slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Your core is built in layers.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name the muscle that makes a six-pack?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Bracing is a skill: what your trunk muscles do.",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Bands of tendon create the six-pack look.",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

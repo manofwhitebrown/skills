@@ -1,0 +1,423 @@
+{
+  "topic": "Biceps Brachii",
+  "kind": "muscle",
+  "region": "biceps",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Two heads, three jobs. Do you know what your biceps really does?"
+    },
+    {
+      "type": "map",
+      "kicker": "Where is it?",
+      "title": "Front of the upper arm",
+      "body": "It runs from your shoulder blade down to the forearm, crossing both the shoulder and the elbow.",
+      "alt": "Front and back body diagrams with the biceps highlighted on the front of the upper arm."
+    },
+    {
+      "type": "spotlight",
+      "kicker": "Zoom in",
+      "title": "Meet the two heads",
+      "labels": [
+        {
+          "label": "Long head",
+          "note": "Starts at the top of the shoulder blade",
+          "at": 0.15,
+          "part": "biceps_long_head"
+        },
+        {
+          "label": "Short head",
+          "note": "Starts at the coracoid process",
+          "at": 0.5,
+          "part": "biceps_short_head"
+        },
+        {
+          "label": "Tendon to the radius",
+          "note": "Attaches just below the elbow",
+          "at": 0.9
+        }
+      ],
+      "body": "Both heads join into one muscle belly and attach below the elbow.",
+      "region": [
+        "biceps"
+      ],
+      "alt": "Zoomed biceps diagram with the long head, short head and tendon to the radius labelled."
+    },
+    {
+      "type": "facts",
+      "kicker": "The basics",
+      "title": "Biceps at a glance",
+      "items": [
+        {
+          "label": "Parts",
+          "value": "Two heads: long head and short head"
+        },
+        {
+          "label": "Starts at",
+          "value": "The shoulder blade (scapula)"
+        },
+        {
+          "label": "Attaches to",
+          "value": "The radius bone of the forearm"
+        },
+        {
+          "label": "Nerve supply",
+          "value": "Musculocutaneous nerve"
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "What it does",
+      "title": "Three jobs, not one",
+      "points": [
+        {
+          "head": "Bends the elbow",
+          "body": "The job everyone knows: curling your hand towards your shoulder."
+        },
+        {
+          "head": "Turns the palm up",
+          "body": "Called supination. Think of turning a screwdriver or opening a door handle."
+        },
+        {
+          "head": "Helps lift the arm",
+          "body": "It assists the shoulder when you raise your arm forward."
+        }
+      ],
+      "layout": "timeline"
+    },
+    {
+      "type": "art",
+      "kicker": "In motion",
+      "title": "How a curl works",
+      "art_file": "art-example-curl.py",
+      "alt": "Diagram of a biceps curl: arm straight at the start, fully curled at the end, hand path dashed."
+    },
+    {
+      "type": "exercises",
+      "kicker": "Train it",
+      "title": "4 moves that work it",
+      "items": [
+        {
+          "name": "Incline dumbbell curl",
+          "cue": "Arms hang behind your body, so the long head may get a deeper stretch.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Hammer curl",
+          "cue": "Palms face each other. May shift more work to the muscles under and beside the biceps.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "EZ-bar curl",
+          "cue": "A classic. Keep your elbows by your sides and lower slowly.",
+          "tag": "Beginner"
+        },
+        {
+          "name": "Underhand chin-up",
+          "cue": "Back and biceps together. Use a band or a machine if you need help.",
+          "tag": "Advanced"
+        }
+      ]
+    },
+    {
+      "type": "mistakes",
+      "kicker": "Fix your form",
+      "title": "Common curl mistakes",
+      "items": [
+        {
+          "wrong": "Swinging the weight up with your back",
+          "fix": "Pick a lighter weight and keep your torso still"
+        },
+        {
+          "wrong": "Elbows drifting far forward",
+          "fix": "Keep them close to your sides"
+        },
+        {
+          "wrong": "Dropping the weight fast on the way down",
+          "fix": "Lower it slowly, about 2 to 3 seconds"
+        },
+        {
+          "wrong": "Stopping halfway down",
+          "fix": "Straighten the arm fully each rep"
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "myth": "Biceps make up most of your upper arm.",
+      "fact": "Your triceps, on the back of the arm, is the bigger muscle group.",
+      "why": "If you want bigger-looking arms, train both sides of the arm."
+    },
+    {
+      "type": "takeaway",
+      "kicker": "Remember",
+      "title": "The takeaway",
+      "points": [
+        "Biceps bends the elbow and turns the palm up",
+        "It has two heads: long and short",
+        "Control and full range beat swinging heavy weights"
+      ],
+      "cta": "Save this as your biceps cheat sheet for arm day.",
+      "sources": "OpenStax Anatomy and Physiology; Kenhub; StatPearls"
+    }
+  ],
+  "caption": "Biceps brachii decoded: where it is, what it really does, and 4 moves to train it. Swipe through and tell me which curl you do most.",
+  "hashtags": [
+    "anatomy",
+    "biceps",
+    "fitnessfacts",
+    "gymtips",
+    "bodydecoded"
+  ],
+  "story_poll": {
+    "question": "Do you train biceps directly?",
+    "options": [
+      "Yes",
+      "No",
+      "Only on arm day"
+    ]
+  },
+  "brief": {
+    "audience": "Gym-goers and beginners who curl but have never seen what a biceps is made of",
+    "problem": "People know 'biceps' but not that it has two heads and does more than bend the elbow",
+    "angle": "One muscle, two heads, three jobs",
+    "pillar": "anatomy_decoded",
+    "objective": "saves",
+    "hook_type": "curiosity_gap",
+    "measurement": "Track saves per reach at 24h and 7d; compare only with other saves-objective posts",
+    "evidence": [
+      {
+        "claim": "The long head starts at the supraglenoid tubercle and the short head at the coracoid process of the scapula",
+        "slides": [
+          2,
+          3,
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The biceps attaches to the radial tuberosity of the radius and crosses both the shoulder and the elbow",
+        "slides": [
+          2,
+          3,
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The musculocutaneous nerve supplies the biceps brachii",
+        "slides": [
+          4
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The biceps flexes the elbow, supinates the forearm and assists shoulder flexion",
+        "slides": [
+          5,
+          6,
+          10
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "The triceps is the larger muscle group of the upper arm",
+        "slides": [
+          9
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Incline curls may stretch the long head more, and hammer grips may shift work to the muscles beside and under the biceps",
+        "slides": [
+          7
+        ],
+        "status": "emerging",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ],
+        "note": "training claim; slide wording is hedged with 'may'"
+      }
+    ],
+    "hook_candidates": [
+      {
+        "text": "Two heads, three jobs. Do you know what your biceps really does?",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 5,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Your biceps has two heads. Do you know where they start?",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Your biceps does more than bend your elbow.",
+        "type": "misconception",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Biceps long head vs short head: what is different?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 3,
+          "specificity": 5,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What turns your palm up when you curl?",
+        "type": "direct_question",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Inside a curl: what the biceps does at each stage.",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Learn the biceps in ten slides.",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 2,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One muscle. Two heads. Three jobs.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Can you name both heads of the biceps?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why do curls feel different when you turn your palms?",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 3,
+          "specificity": 3,
+          "relevance": 4
+        }
+      }
+    ],
+    "verification_mode": "offline",
+    "needs_testing": []
+  }
+}

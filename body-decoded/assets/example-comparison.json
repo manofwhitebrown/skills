@@ -1,0 +1,307 @@
+{
+  "topic": "Biceps vs Brachialis",
+  "kind": "muscle",
+  "region": [
+    "biceps"
+  ],
+  "view": "front",
+  "series": {
+    "name": "Muscle pairs",
+    "part": 1,
+    "of": 4
+  },
+  "brief": {
+    "audience": "Gym-goers who curl regularly and have heard 'brachialis' but cannot say how it differs from the biceps",
+    "problem": "Two muscles both bend the elbow; people do not know which does what or why grip changes the exercise",
+    "angle": "Same job at the elbow, very different design: one crosses two joints and turns the palm, the other is a deep specialist",
+    "pillar": "anatomy_decoded",
+    "objective": "saves",
+    "hook_type": "comparison",
+    "hook_candidates": [
+      {
+        "text": "Biceps vs brachialis: what's different?",
+        "type": "comparison",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 3,
+          "specificity": 4,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Two muscles bend your elbow. Only one does this.",
+        "type": "curiosity_gap",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 5,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "The arm muscle hiding under your biceps",
+        "type": "unexpected_anatomy",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Why your curl grip changes which muscle works",
+        "type": "problem_identification",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 5
+        }
+      },
+      {
+        "text": "Can you tell these two arm muscles apart?",
+        "type": "knowledge_challenge",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 4,
+          "specificity": 2,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What lies beneath your biceps?",
+        "type": "hidden_mechanism",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 2,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Understand your elbow flexors in six slides",
+        "type": "specific_promise",
+        "scores": {
+          "clarity": 5,
+          "curiosity": 3,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "One bends the elbow. One also turns the palm.",
+        "type": "visual_revelation",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 4,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "Your biceps is not the only elbow bender",
+        "type": "contradiction",
+        "scores": {
+          "clarity": 4,
+          "curiosity": 4,
+          "specificity": 3,
+          "relevance": 4
+        }
+      },
+      {
+        "text": "What connects your curl to a lever?",
+        "type": "unexpected_connection",
+        "scores": {
+          "clarity": 3,
+          "curiosity": 4,
+          "specificity": 2,
+          "relevance": 3
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "claim": "Biceps brachii crosses both the shoulder and elbow joints",
+        "slides": [
+          2,
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Brachialis crosses only the elbow and lies deep to the biceps",
+        "slides": [
+          2,
+          3
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Biceps also supinates the forearm; brachialis flexes the elbow regardless of forearm position",
+        "slides": [
+          3,
+          5,
+          6
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "StatPearls",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ]
+      },
+      {
+        "claim": "Elbow flexion by these muscles is a class 3 lever",
+        "slides": [
+          4,
+          6
+        ],
+        "status": "established",
+        "checks": [
+          {
+            "source": "OpenStax Anatomy and Physiology",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          },
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ],
+        "note": "verify the exact lever wording against the textbook before posting"
+      },
+      {
+        "claim": "Grip changes how much help each elbow flexor gets, but how much is not settled",
+        "slides": [
+          5
+        ],
+        "status": "emerging",
+        "checks": [
+          {
+            "source": "Kenhub",
+            "method": "recalled",
+            "supports": "yes",
+            "note": "recalled from general knowledge; not opened this session"
+          }
+        ],
+        "note": "slide says the evidence is mixed"
+      }
+    ],
+    "measurement": "Saves per reach at 24h and 7d; compare against other saves-objective posts; log hook type 'comparison'",
+    "needs_testing": [
+      "Whether a comparison cover out-saves a curiosity-gap cover for this account"
+    ],
+    "verification_mode": "offline"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "Biceps vs brachialis: what's different?",
+      "title": "Two elbow benders"
+    },
+    {
+      "type": "map",
+      "kicker": "Where they sit",
+      "title": "One on top, one underneath",
+      "body": "The biceps is the visible muscle on the front of the upper arm. The brachialis lies deeper, under it, and the figure cannot draw it.",
+      "alt": "Front and back body diagrams with the biceps highlighted on the front of the upper arm."
+    },
+    {
+      "type": "compare",
+      "kicker": "Side by side",
+      "title": "Same job, different design",
+      "a": "Biceps brachii",
+      "b": "Brachialis",
+      "rows": [
+        {
+          "label": "Crosses",
+          "a": "Shoulder and elbow",
+          "b": "Elbow only"
+        },
+        {
+          "label": "Position",
+          "a": "Superficial",
+          "b": "Deep, under the biceps"
+        },
+        {
+          "label": "Forearm role",
+          "a": "Also turns the palm up (supination)",
+          "b": "Bends the elbow whatever the grip"
+        }
+      ],
+      "alt": "Two-column comparison of biceps brachii and brachialis: joints crossed, position, forearm role."
+    },
+    {
+      "type": "art",
+      "kicker": "Biomechanics",
+      "title": "Why a curl is a lever",
+      "art_file": "art-kit-lever.py",
+      "body": "The muscle pulls close to the elbow; the weight sits far away. That is a class 3 lever.",
+      "alt": "Schematic class 3 lever: elbow joint at one end, muscle pull in the middle, weight at the far end."
+    },
+    {
+      "type": "bigtext",
+      "kicker": "Grip matters",
+      "text": "Change your grip and you change how much help each muscle gets.",
+      "sub": "Evidence on exactly how much is mixed, so treat it as a clue, not a rule."
+    },
+    {
+      "type": "takeaway",
+      "title": "Remember this",
+      "points": [
+        "Biceps: two joints, also turns the palm",
+        "Brachialis: one joint, deep, pure elbow bender",
+        "A curl is a class 3 lever"
+      ],
+      "cta": "Save this as a quick reference for your next arm day.",
+      "sources": "OpenStax Anatomy and Physiology; StatPearls (NCBI); Kenhub"
+    }
+  ],
+  "caption": "Two muscles bend your elbow, but they are built differently. Swipe for a side-by-side, plus why a curl behaves like a lever. Save it for your next arm day.",
+  "hashtags": [
+    "anatomy",
+    "biceps",
+    "biomechanics",
+    "exercisescience"
+  ]
+}
