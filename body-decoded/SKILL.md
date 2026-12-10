@@ -196,7 +196,8 @@ Layout, fonts, header and structure stay the same so the page reads as one serie
 
 How the theme is chosen:
 - `assets/brand.json` has `"theme": "auto"` (default). Auto applies the mapping above. The resolver (`scripts/theme_resolve.py`) is shared by the builder and the post log, so the log always stores the theme that was drawn (for example `ice`), never `auto`, and series consistency is checked against it. **Do not change themes just for variety:** the same body area keeps the same theme; a change needs a different body area, a different series, or the user's request.
-- Per post: `"brand": {"theme": "sunset"}` overrides auto; give the reason in the brief summary. If the user wants one theme fixed, set `brand.json` to that theme (a fixed theme overrides auto) and keep it.
+- Per post: `"brand": {"theme": "sunset"}` overrides auto; give the reason in the brief summary.
+- Changing theme inside a series: the strategy check warns when the resolved theme differs from earlier posts in the same series. If the change is intended (new body area, new series, or the user asked for it), set `brief.theme_change_reason` in the content JSON to a short reason; the warning then becomes a note that quotes it. Do not set it just to silence the warning. If the user wants one theme fixed, set `brand.json` to that theme (a fixed theme overrides auto) and keep it.
 - One theme for all slides in a post. Never mix themes inside a carousel. Inside a series, one theme.
 - Any single colour can be overridden in `brand` (for example `accent`). Check contrast on `paper`.
 
