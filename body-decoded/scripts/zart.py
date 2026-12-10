@@ -18,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(os.path.dirname(HERE), "assets")
 CREDIT = "Bone, ligament and muscle art adapted from Z-Anatomy (Z-Anatomy.org, CC BY-SA 4.0), built on BodyParts3D (CC BY-SA 2.1 Japan)"
 _C = {}
+STYLE = "2d"   # set per slide by build_carousel: "2d" or "3d"
 
 
 def registry():
@@ -189,6 +190,16 @@ def draw(c, br, sc, x, y_top, w, h, glow=True, outline=True):
     anchors = {}
     c.saveState()
     clip = c.beginPath(); clip.rect(x, y_top - h, w, h); c.clipPath(clip, stroke=0, fill=0)
+    if STYLE == "3d":
+        import zart3d
+        if zart3d.available(sc["region"]):
+            from reportlab.lib.utils import ImageReader
+            for it in sc["items"]:
+                bb = it["s"]["bb"]; mx = (bb[0] + bb[2]) / 2
+                anchors[it["base"]] = (ox + ((W - mx) if flip else mx) * k, oy - (bb[1] + bb[3]) / 2 * k)
+            c.drawImage(ImageReader(zart3d.render(br, sc, min(1400, int(sc["w"] * k * 1.3)))), ox, oy - sc["h"] * k, sc["w"] * k, sc["h"] * k, mask="auto")
+            c.restoreState()
+            return {"k": k, "ox": ox, "oy": oy, "anchors": anchors}
     c.setLineJoin(1)
     lw = max(0.5, min(1.6, k * 1.1))
     for it in sc["items"]:

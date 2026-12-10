@@ -202,3 +202,9 @@ How the theme is chosen:
 
 ### Typography
 Poppins (Bold for titles, Medium for body, Regular for fine print) is the core font and the only one bundled. Hierarchy comes from weight and size. There is no second display typeface. If one is added later, bundle an open-licence font file with its licence, keep Poppins for body text, and apply it to cover and `bigtext` titles only so the series stays consistent.
+
+## Figure style: 2D, 3D or both
+Set `figure_style` in the content JSON from the user's FIGURE line: `"2d"` (default), `"3d"` or `"both"`; one slide may override it with its own `figure_style`.
+`both` draws cover, facts, points, big-text and takeaway figures in 3D and keeps map, spotlight and compare in 2D so labels stay clear.
+3D exists only for the 10 Z-Anatomy crops (shoulder, knee, hip, ankle, spine, elbow, wrist_hand, foot, chest, skull), as shaded still images (needs `pip install numpy`).
+With 3d/both the builder uses a crop wherever one fits. Whole-body muscle maps and the exercise mannequin stay 2D: say so when the build WARNs. Look at every 3D slide before delivery.

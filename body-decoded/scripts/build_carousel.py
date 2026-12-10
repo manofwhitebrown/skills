@@ -1029,6 +1029,8 @@ def _body_atlas_fails(terms):
 def plan_figure(data, regions):
     """Pick one figure engine/atlas for the whole post and report anything that cannot be drawn."""
     want = (data.get("figure") or "auto").lower()
+    if (data.get("figure_style") or "2d").lower() in ("3d", "both") and want == "auto":
+        want = "prefer3d"
     allterms = []
     def add(r):
         allterms.extend([r] if isinstance(r, str) else list(r or []))
@@ -1040,9 +1042,9 @@ def plan_figure(data, regions):
                 add(lb["part"])
     FIG["side"] = data.get("side", "both")
     FIG["z"] = None
-    if want in ("auto", "zanat") and allterms:
+    if want in ("auto", "zanat", "prefer3d") and allterms:
         zp = z_plan(allterms, (data.get("crop") or {}).get("region"), (data.get("crop") or {}).get("view"))
-        if zp and (want == "zanat" or _body_atlas_fails(allterms)):
+        if zp and (want in ("zanat", "prefer3d") or _body_atlas_fails(allterms)):
             FIG["z"] = zp; FIG["engine"] = "atlas"; FIG["cache"].clear()
             NOTES.append(f"figure: drawn from the Z-Anatomy {zp['region']} crop ({zp['view']} view), which shows bone, tendon, ligament and muscle together")
             return None
@@ -1104,6 +1106,13 @@ def main():
         if t not in TYPES:
             sys.exit(f"Unknown slide type {t!r}; use one of {sorted(TYPES)}")
         s.setdefault("_regions", regions)
+        # 2d / 3d / both. "both": 3D for the hero slides, flat 2D where labels and comparisons must read clearly.
+        mode = (s.get("figure_style") or data.get("figure_style") or "2d").lower()
+        if mode not in ("2d", "3d", "both"):
+            sys.exit(f"figure_style must be 2d, 3d or both, not {mode!r}")
+        ZA.STYLE = ("3d" if t in ("cover", "takeaway", "facts", "bigtext", "points") else "2d") if mode == "both" else mode
+        if ZA.STYLE == "3d" and not FIG["z"]:
+            WARN.append(f"slide {i}: no 3D art for this figure, drawn in 2D")
         if t == "cover":
             ser = data.get("series") or {}
             if isinstance(ser, dict) and ser.get("part") and ser.get("of"):
