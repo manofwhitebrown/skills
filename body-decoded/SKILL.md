@@ -45,7 +45,8 @@ Install needs: `reportlab`, `pypdfium2` (or `pdftoppm`) and `Pillow`. Fonts and 
 - **Group names light several parts with separate tones; part names light one.** More than three parts at once share one tone, so say "the quads" in copy, not "the highlighted head".
 - **Joint zones are approximate glows**, never exact. Say "around the knee".
 - **Heads that the drawing merges** (pectoralis major heads, biceps femoris heads, infraspinatus plus teres minor, erector spinae) cannot be shown separately. Check the `note` that `lookup` prints.
-- **Keep the art credit.** `caption.txt` ends with the licence credit for the atlas used. Do not remove it (CC BY 4.0 requires attribution).
+- **Keep the art credit.** `caption.txt` ends with the licence credit for the atlas used. Do not remove it. The graves atlas is CC BY 4.0 and the Z-Anatomy crops are CC BY-SA 4.0; both require attribution, and Z-Anatomy art also carries a share-alike note, which the builder adds to the caption automatically. The credit goes in the caption only, never on the slide images.
+- **The example JSONs in `assets/` are demo data.** Their evidence is recorded as `recalled` (offline mode), not retrieved, so they print DOUBLE-CHECK notes. Never reuse their claims in a real post without checking them again.
 - **Copyright.** Facts are free to use; wording is not. Write origins, insertions and exercise cues in your own words. Some textbook sites forbid reuse of their text.
 - **A source name is not evidence.** Never mark a claim `established` because a source is listed or because the user said it is true. It needs a recorded check that the source supports that claim, with a locator. If the check cannot be made, soften or remove the claim.
 - **Alt text is hand-written for map, spotlight, art and compare slides.** Generated alt is a fallback for the other types only. For a knowledge-challenge cover, the title override and the alt must not name the answer.
@@ -166,7 +167,7 @@ Each post and each slide should have its own idea. Do this every time:
 
 ## The body figure
 
-The cover and map slides use a real vector anatomy chart (two bundled open-source atlases), drawn in the theme colours with the target glowing and every head in its own tone. Order of preference:
+The cover and map slides use a real vector anatomy chart (three bundled open-source atlases: graves, omm and the baked Z-Anatomy crops), drawn in the theme colours with the target glowing and every head in its own tone. Order of preference:
 
 1. **Built-in atlas figure** (default). Best for anything `lookup` says is drawable.
 2. **Supplied illustration.** If a connector or image tool gives a better picture of a deep structure, save a PNG and set `"figure_image"` (post-level or per slide). Check it is anatomically right first.
@@ -200,4 +201,4 @@ How the theme is chosen:
 - Any single colour can be overridden in `brand` (for example `accent`). Check contrast on `paper`.
 
 ### Typography
-Poppins (Bold for titles, Medium for body, Regular for fine print) is the core font and the only one bundled. Hierarchy comes from weight and size. **Not yet implemented [TEST]:** a controlled second typeface for display titles. If added later, bundle an open-licence font file with its licence, keep Poppins for body text, and apply it to cover and `bigtext` titles only so the series stays consistent.
+Poppins (Bold for titles, Medium for body, Regular for fine print) is the core font and the only one bundled. Hierarchy comes from weight and size. There is no second display typeface. If one is added later, bundle an open-licence font file with its licence, keep Poppins for body text, and apply it to cover and `bigtext` titles only so the series stays consistent.

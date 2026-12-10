@@ -7,4 +7,5 @@ Claude skill for anatomy-based fitness carousels. Includes 10 baked Z-Anatomy re
 
 
 ## Prompt
-`archive/` holds the old 120 KB super prompt for reference only. Use the short prompt that points at this skill (SKILL URL = this repo's zip).
+`prompt/body-decoded-prompt-v3_2.txt` is the current short prompt that points at this skill (it clones this repo first and falls back to the zip).
+`archive/` holds the old 120 KB super prompt for reference only.
