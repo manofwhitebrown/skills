@@ -66,8 +66,10 @@ Do not ask me questions. If the input is ambiguous, cover it sensibly and say wh
      into caption.txt. Never delete or shorten them there.
 
 2. WHAT GOES ON THE SLIDES (and what does not)
-   - NO credits slide. NO art credit, licence line, source line, file name, tool name or URL on any slide image.
+   - NO credits slide. NO art credit, licence line, file name, tool name or URL on any slide image.
      The credit and licence note live in caption.txt, which the skill writes. Keep them there and deliver it.
+     The one source line allowed is the takeaway slide's `sources` field: the skill's strict check FAILS without it. It
+     names only the textbooks or references you actually checked (never art or licences).
    - Plain, human wording only. The one honesty note allowed on a drawing is "Simplified illustration".
    - The last slide is the takeaway with one call to action that matches the objective. If an extra slide would help,
      make it a "good to know" slide (a common mistake, a limit of the drawing, a real misconception) rather than
