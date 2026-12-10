@@ -1147,6 +1147,8 @@ def main():
         cap += ["", "Anatomy art: " + ZA.CREDIT + ". Shared under CC BY-SA 4.0."]
     elif plan is not None and FIG["engine"] == "atlas":
         cap += ["", "Anatomy art: " + ATL.CREDITS[FIG["atlas"]] + "."]
+    for line in data.get("extra_credits") or []:   # downloaded art: caption only, never on a slide
+        cap += ["", str(line)]
     open(os.path.join(a.out, "caption.txt"), "w", encoding="utf-8").write("\n".join(cap).strip() + "\n")
     alts = []
     for i, sl in enumerate(slides, 1):

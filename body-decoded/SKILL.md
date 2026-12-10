@@ -208,3 +208,7 @@ Set `figure_style` in the content JSON from the user's FIGURE line: `"2d"` (defa
 `both` draws cover, facts, points, big-text and takeaway figures in 3D and keeps map, spotlight and compare in 2D so labels stay clear.
 3D exists only for the 10 Z-Anatomy crops (shoulder, knee, hip, ankle, spine, elbow, wrist_hand, foot, chest, skull), as shaded still images (needs `pip install numpy`).
 With 3d/both the builder uses a crop wherever one fits. Whole-body muscle maps and the exercise mannequin stay 2D: say so when the build WARNs. Look at every 3D slide before delivery.
+
+## MAKE items (only when the user names them)
+Items on the user's MAKE line are an allowed exception to the CANNOT DRAW / "stays unlit" rules: use free-licensed art (public domain, CC0, CC BY, CC BY-SA), else an original drawing labelled "Simplified illustration", else text.
+For downloaded art, add one string per source to `extra_credits` in the content JSON (author, title, licence, link, changes made). The builder writes it to `caption.txt` on every build. Never put it on a slide.
