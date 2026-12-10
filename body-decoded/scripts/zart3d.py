@@ -83,7 +83,7 @@ def render(br, sc, px_w):
         groups[g].append((xy, V @ toward, T, np.stack([N @ right, N @ up, N @ toward], 1), np.array([c.red, c.green, c.blue])))
     rgb, zs = _layer(groups["solid"], W, H)
     alpha = np.isfinite(zs).astype(np.float32)
-    for name, front, behind in (("ghost", .16, 0.), ("hi", 1., .45)):
+    for name, front, behind in (("ghost", .16, 0.), ("hi", 1., .80)):
         col, zz = _layer(groups[name], W, H)
         a = np.where(np.isfinite(zz), np.where(zz >= zs - .0005, front, behind), 0.).astype(np.float32)
         tot = a + alpha * (1 - a)
