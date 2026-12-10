@@ -108,8 +108,8 @@ def cmd_list():
     print("\nCANNOT BE DRAWN (use art slides / text):", ", ".join(sorted(r["undrawable"])))
 
 
-def cmd_check(path):
-    d = json.load(open(path, encoding="utf-8"))
+def collect_terms(d):
+    """Every body-part term a content JSON asks the figure to draw: [(term, where)]."""
     terms = []
     def add(r, where):
         for t in ([r] if isinstance(r, str) else (r or [])):
@@ -120,16 +120,58 @@ def cmd_check(path):
         for lb in s.get("labels", []) or []:
             if lb.get("part"):
                 add(lb["part"], f"slide {i} label")
+    return terms
+
+
+def z_nonmuscle(term):
+    """True when the Z-Anatomy registry knows the term and every structure behind it is a ligament, bone, tendon,
+    cartilage, capsule or fascia. Deep MUSCLES stay under the body-atlas rule (never claimed as lit), crop or not."""
+    r = ZA.resolve(term)
+    ids = (r.get("ids") or []) if r.get("kind") in ("structure", "group") else []
+    return bool(ids) and all((ZA.resolve(i).get("cat") or "muscle") != "muscle" for i in ids)
+
+
+def z_figure_plan(d, terms=None):
+    """The Z-Anatomy crop plan the builder will use for this post, or None. Mirrors build_carousel.plan_figure: a crop is
+    used when figure is zanat / figure_style is 3d or both, or when the whole-body atlas cannot draw every term and one
+    crop can. Bones, tendons and ligaments (ACL, menisci ...) are only drawable this way."""
+    names = [t for t, _ in (terms if terms is not None else collect_terms(d))]
+    if not names:
+        return None
+    import importlib.util
+    here = os.path.dirname(os.path.abspath(__file__))
+    spec = importlib.util.spec_from_file_location("bc", os.path.join(here, "build_carousel.py"))
+    bc = importlib.util.module_from_spec(spec); spec.loader.exec_module(bc)
+    crop = d.get("crop") or {}
+    zp = bc.z_plan(names, crop.get("region"), crop.get("view"))
+    want = (d.get("figure") or "auto").lower()
+    if (d.get("figure_style") or "2d").lower() in ("3d", "both") and want == "auto":
+        want = "prefer3d"
+    if zp and (want in ("zanat", "prefer3d") or bc._body_atlas_fails(names)):
+        return zp
+    return None
+
+
+def cmd_check(path):
+    d = json.load(open(path, encoding="utf-8"))
+    terms = collect_terms(d)
     bad = 0
+    zp = z_figure_plan(d, terms)
+    if zp:   # ligaments, bones, tendons and menisci are drawn from the Z-Anatomy crop; muscles are still judged below
+        zt = [t for t, _ in terms if z_nonmuscle(t)]
+        terms = [(t, w) for t, w in terms if t not in zt]
+        if zt:
+            print(f"Z-Anatomy {zp['region']} crop ({zp['view']} view) draws: {', '.join(sorted(set(zt)))}")
     for t, where in terms:
         res = ATL.resolve(t)
         if res["kind"] in ("unknown", "undrawable"):
             bad += 1
             print(f"PROBLEM  {where}: {t!r} -> {res['kind']}" + (f" ({res['info']['why']})" if res["kind"] == "undrawable" else ""))
-    sel = ATL.selection([t for t, _ in terms], atl=(d.get("figure") if d.get("figure") in ("graves", "omm") else None))
-    print(f"atlas that will be used: {sel['atlas']} (graves covers {sel['coverage']['graves']} parts, omm covers {sel['coverage']['omm']})")
-    for m in sel["missing"]:
-        bad += 1; print(f"PROBLEM  {m} is not drawable in {sel['atlas']}")
+    if terms:
+        sel = ATL.selection([t for t, _ in terms], atl=(d.get("figure") if d.get("figure") in ("graves", "omm") else None))
+        print(f"atlas that will be used: {sel['atlas']} (graves covers {sel['coverage']['graves']} parts, omm covers {sel['coverage']['omm']})")
+        for m in sel["missing"]:
+            bad += 1; print(f"PROBLEM  {m} is not drawable in {sel['atlas']}")
     print("OK" if not bad else f"{bad} problem(s) to fix")
     return 1 if bad else 0
 

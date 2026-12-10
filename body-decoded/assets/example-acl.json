@@ -1,0 +1,337 @@
+{
+ "topic": "ACL",
+ "kind": "ligament",
+ "region": [
+  "cruciate ligaments"
+ ],
+ "figure": "zanat",
+ "crop": {
+  "region": "knee",
+  "view": "front"
+ },
+ "figure_style": "both",
+ "slides": [
+  {
+   "type": "cover",
+   "hook": "There is an X inside your knee. Here is what it holds back."
+  },
+  {
+   "type": "map",
+   "kicker": "Where is it?",
+   "title": "Inside the knee",
+   "body": "The ACL and its partner, the PCL, cross like an X in the middle of the knee, linking the thigh bone to the shin bone.",
+   "alt": "Front view of the right knee with the thigh and shin bones, and the crossed ACL and PCL lit in lime at the centre of the joint."
+  },
+  {
+   "type": "spotlight",
+   "kicker": "Zoom in",
+   "title": "Two ligaments, one X",
+   "labels": [
+    {
+     "label": "ACL",
+     "note": "Runs from the thigh bone to the shin bone",
+     "part": "anterior cruciate ligament"
+    },
+    {
+     "label": "PCL",
+     "note": "Its partner; together they form the X",
+     "part": "posterior cruciate ligament"
+    }
+   ],
+   "alt": "Close-up of the knee with callouts pointing to the anterior cruciate ligament (ACL) and the posterior cruciate ligament (PCL), crossing in the centre."
+  },
+  {
+   "type": "facts",
+   "kicker": "The basics",
+   "title": "ACL at a glance",
+   "items": [
+    {
+     "label": "Connects",
+     "value": "Thigh bone (femur) to shin bone (tibia)"
+    },
+    {
+     "label": "Sits",
+     "value": "Inside the knee joint, not on the outside"
+    },
+    {
+     "label": "Partner",
+     "value": "The PCL; together they cross like an X"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "What it does",
+   "title": "Why it matters",
+   "points": [
+    {
+     "head": "Stops the forward slide",
+     "body": "It is the main restraint against the shin bone sliding forward under the thigh bone."
+    },
+    {
+     "head": "Helps control twisting",
+     "body": "It also helps limit rotation of the shin bone, working with other knee structures."
+    },
+    {
+     "head": "Two working parts",
+     "body": "One bundle is tighter as the knee bends, the other nearer a straight knee."
+    }
+   ]
+  },
+  {
+   "type": "bigtext",
+   "kicker": "Good to know",
+   "text": "ACL injuries often happen with no contact at all.",
+   "sub": "Pivots, sudden stops and awkward landings are common moments."
+  },
+  {
+   "type": "takeaway",
+   "kicker": "Remember",
+   "title": "The takeaway",
+   "points": [
+    "It crosses its partner, the PCL, like an X",
+    "It mainly stops the shin sliding forward",
+    "Pivots, braking and landings load it hard"
+   ],
+   "cta": "Save this to remember what the X in your knee does.",
+   "sources": "StatPearls; Physiopedia; SportsMedReview"
+  }
+ ],
+ "caption": "The ACL decoded in 7 slides: where it sits, what it does and why it matters. Save this for later.",
+ "hashtags": [
+  "anatomy",
+  "acl",
+  "kneehealth",
+  "fitnessfacts"
+ ],
+ "brief": {
+  "audience": "Gym-goers and runners who hear 'ACL' but do not know what it does",
+  "problem": "People know the name but not the job of the ligament",
+  "angle": "The ACL as an X inside the knee that stops the shin sliding forward",
+  "pillar": "anatomy_decoded",
+  "objective": "saves",
+  "hook_type": "unexpected_anatomy",
+  "measurement": "Track saves per reach at 24h and 7d; compare only with other saves-objective posts",
+  "verification_mode": "offline",
+  "needs_testing": [],
+  "hook_candidates": [
+   {
+    "text": "There is an X inside your knee. Here is what it holds back.",
+    "type": "unexpected_anatomy",
+    "scores": {
+     "clarity": 5,
+     "curiosity": 5,
+     "specificity": 4,
+     "relevance": 5
+    }
+   },
+   {
+    "text": "Your knee has two ligaments that cross. Do you know what they do?",
+    "type": "direct_question",
+    "scores": {
+     "clarity": 4,
+     "curiosity": 4,
+     "specificity": 3,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "Most people can name the ACL. Few know what it actually does.",
+    "type": "misconception",
+    "scores": {
+     "clarity": 4,
+     "curiosity": 4,
+     "specificity": 3,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "Follow one ligament from thigh bone to shin bone.",
+    "type": "visual_revelation",
+    "scores": {
+     "clarity": 3,
+     "curiosity": 3,
+     "specificity": 4,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "The ACL stops your shin sliding forward. Here is how.",
+    "type": "hidden_mechanism",
+    "scores": {
+     "clarity": 4,
+     "curiosity": 4,
+     "specificity": 4,
+     "relevance": 5
+    }
+   },
+   {
+    "text": "Understand the ACL in seven slides.",
+    "type": "specific_promise",
+    "scores": {
+     "clarity": 4,
+     "curiosity": 2,
+     "specificity": 3,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "The ACL and PCL cross like an X to guard your knee.",
+    "type": "unexpected_connection",
+    "scores": {
+     "clarity": 4,
+     "curiosity": 3,
+     "specificity": 4,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "Can you name the ligament that stops your shin sliding forward?",
+    "type": "knowledge_challenge",
+    "scores": {
+     "clarity": 3,
+     "curiosity": 4,
+     "specificity": 3,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "Why does the knee need a ligament inside the joint?",
+    "type": "problem_identification",
+    "scores": {
+     "clarity": 3,
+     "curiosity": 3,
+     "specificity": 3,
+     "relevance": 4
+    }
+   },
+   {
+    "text": "The ACL has two bundles. One tightens when you bend.",
+    "type": "curiosity_gap",
+    "scores": {
+     "clarity": 3,
+     "curiosity": 4,
+     "specificity": 4,
+     "relevance": 3
+    }
+   }
+  ],
+  "evidence": [
+   {
+    "claim": "The ACL runs inside the knee from the femur to the tibia, and the ACL and PCL cross like an X",
+    "slides": [
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "status": "established",
+    "checks": [
+     {
+      "source": "SportsMedReview",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "StatPearls",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "Physiopedia",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     }
+    ]
+   },
+   {
+    "claim": "The ACL is the main restraint against the tibia sliding forward relative to the femur and helps limit rotation",
+    "slides": [
+     1,
+     5,
+     7
+    ],
+    "status": "established",
+    "checks": [
+     {
+      "source": "SportsMedReview",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "StatPearls",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "Physiopedia",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     }
+    ]
+   },
+   {
+    "claim": "The ACL has two bundles: one tighter as the knee bends (anteromedial), one nearer extension (posterolateral)",
+    "slides": [
+     5
+    ],
+    "status": "established",
+    "checks": [
+     {
+      "source": "SportsMedReview",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "StatPearls",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "Physiopedia",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     }
+    ]
+   },
+   {
+    "claim": "ACL injuries often happen without contact, in pivoting, decelerating or landing moments",
+    "slides": [
+     6,
+     7
+    ],
+    "status": "established",
+    "checks": [
+     {
+      "source": "SportsMedReview",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "StatPearls",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     },
+     {
+      "source": "Physiopedia",
+      "method": "recalled",
+      "supports": "yes",
+      "note": "recalled from general knowledge; not opened this session"
+     }
+    ]
+   }
+  ]
+ }
+}

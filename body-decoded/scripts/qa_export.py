@@ -51,6 +51,13 @@ def region_words(term):
             words |= toks(ATL.registry()["parts"][pk].get("name"), 4)
     except Exception:  # noqa
         pass
+    try:
+        import zart as ZA
+        zr = ZA.resolve(term)
+        if zr.get("kind") in ("structure", "group"):
+            words |= toks(zr.get("name"), 3)
+    except Exception:  # noqa
+        pass
     return words
 
 
@@ -81,6 +88,12 @@ def check_alt(data, lines, fails, notes):
         fails.append("alt-text.txt slide numbers are not 1..N in order")
     bodies = {}
     ud = undrawable_names()
+    try:  # a Z-Anatomy crop can draw ligaments, bones and tendons the whole-body atlas cannot
+        import anatomy as AN, zart as ZA
+        if AN.z_figure_plan(data):
+            ud = [n for n in ud if n not in ("bones", "ligaments") and not AN.z_nonmuscle(n)]
+    except Exception:  # noqa
+        pass
     for i, sl in enumerate(slides, 1):
         if i > len(parsed):
             break

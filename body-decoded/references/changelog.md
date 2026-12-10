@@ -1,5 +1,9 @@
 # Changelog
 
+## Ligament, bone and tendon posts now pass the checks
+- `anatomy.py check` and `qa_export.py` only consulted the whole-body atlas, so a post naming a structure that only a Z-Anatomy crop can draw (ACL, PCL, menisci, bones) failed the documented strict chain even though the builder could draw it. Both now ask the same question the builder asks (`anatomy.z_figure_plan`). Only ligament, bone, tendon, cartilage, capsule and fascia terms are exempted; deep muscles (supraspinatus, brachialis ...) still fail as before.
+- New fixture `assets/example-acl.json` (ligament post, Z-Anatomy knee crop) so the selftest covers this path (375 checks).
+
 ## Part 5: see-through exercise figure, no on-slide credits, lean prompt
 - New `scripts/mannequin.py`: one tested, see-through side-view figure (squat, deadlift, curl, overhead press, push-up) with ghost frames, joint angles, to-scale equipment and muscle spindles that lengthen and shorten with the pose. 94 new checks in `selftest.py` (370 total). Docs: `references/exercise-figure.md`; example: `assets/art-example-squat.py` used in `assets/example-quads.json`.
 - Credits moved off the slides: no Credits slide, no source or licence footer. The credit stays in `caption.txt`. Rule added to SKILL.md.
