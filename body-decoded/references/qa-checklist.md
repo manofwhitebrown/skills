@@ -40,3 +40,6 @@ Every `WARN`/`FAIL` is fixed (a post with an unresolved strategy FAIL, anatomy P
 - [ ] Upload the PNGs in order (Instagram does not accept the PDF); paste each alt-text line
 - [ ] Keep the "Anatomy art" credit; do not paste the "Story sticker idea" block into the caption
 - [ ] `log-add` run and the updated `post-log.jsonl` handed back to the user
+
+- **No credit text on any slide image** (no Credits slide, no licence or source footer). The credit is in `caption.txt` only.
+- **Exercise slides:** the figure is see-through (bone line and muscle visible through the body), feet on the floor, same camera in every frame, and the caption says "Simplified illustration".

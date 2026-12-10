@@ -438,6 +438,20 @@ with _cl.redirect_stdout(_io.StringIO()) as _buf:
     import anatomy as _AN; _AN.cmd_lookup(["supraspinatus", "acl"])
 T("lookup: reports Z-Anatomy crops for muscles the body charts cannot draw", "Z-ANATOMY" in _buf.getvalue() and "supraspinatus" in _buf.getvalue().lower(), _buf.getvalue())
 
+# ---------------------------------------------------------------- 6c. see-through exercise figure (mannequin.py)
+print("--- 6c. exercise figure")
+_mp = subprocess.run([sys.executable, os.path.join(HERE, "mannequin.py"), "--selftest"], capture_output=True, text=True)
+for _l in _mp.stdout.splitlines():
+    if _l.startswith("ok   ") or _l.startswith("FAIL "):
+        T("mannequin: " + _l[5:], _l.startswith("ok   "))
+T("mannequin: module self-test exits 0", _mp.returncode == 0, _mp.stdout[-300:])
+_png = os.path.join(tempfile.mkdtemp(), "sq.png")
+_rp = subprocess.run([sys.executable, os.path.join(HERE, "mannequin.py"), "back_squat", _png], capture_output=True, text=True)
+T("mannequin: renders a back-squat sequence to PNG", _rp.returncode == 0 and os.path.exists(_png), _rp.stderr[-300:])
+_ex = open(os.path.join(os.path.dirname(HERE), "assets", "example-quads.json"), encoding="utf-8").read()
+T("example post has an exercise art slide and no credits slide or on-slide source tag",
+  "art-example-squat.py" in _ex and "\"title\": \"Credits\"" not in _ex and "CC BY-SA" not in _ex)
+
 # ---------------------------------------------------------------- 7. the suite itself
 print("--- 7. test-suite hygiene")
 T("this suite executed a meaningful number of checks", TOTAL >= 150, TOTAL)

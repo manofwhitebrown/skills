@@ -72,6 +72,14 @@
       ]
     },
     {
+      "type": "art",
+      "kicker": "In motion",
+      "title": "The quads in a squat",
+      "art_file": "art-example-squat.py",
+      "body": "Knees and hips bend together. The quads (highlighted) lengthen on the way down and shorten on the way up. Simplified illustration.",
+      "alt": "Three see-through figures show a back squat standing, halfway and at the bottom, with the quadriceps on the front of the thigh highlighted and the knee bend marked in each."
+    },
+    {
       "type": "exercises",
       "kicker": "Train it",
       "title": "4 moves that work it",
@@ -160,7 +168,7 @@
           2,
           3,
           5,
-          8
+          9
         ],
         "status": "established",
         "checks": [
@@ -183,8 +191,8 @@
         "slides": [
           3,
           5,
-          8,
-          9
+          9,
+          10
         ],
         "status": "established",
         "checks": [
@@ -207,7 +215,8 @@
         "slides": [
           2,
           5,
-          9
+          6,
+          10
         ],
         "status": "established",
         "checks": [
@@ -230,7 +239,7 @@
         "slides": [
           1,
           5,
-          9
+          10
         ],
         "status": "established",
         "checks": [
@@ -314,7 +323,7 @@
       {
         "claim": "Hip flexor stretches can also lengthen rectus femoris because it crosses the hip",
         "slides": [
-          8
+          9
         ],
         "status": "established",
         "checks": [

@@ -107,6 +107,12 @@ Slide types (all take optional `kicker`, a small label above the title):
 
 `points` also takes `"layout": "cards"` (default), `"timeline"` or `"bignum"`. Any slide can take `figure_image` to use a supplied anatomical illustration. Brand, accent colour and handle live in `assets/brand.json` and can be overridden per post in `brand`.
 
+## Exercise slides and credits
+
+- **Exercise or movement posts:** draw the person with `scripts/mannequin.py` (see-through figure, ghost of the previous pose, joint angles, tested). Details: `references/exercise-figure.md`. Do not hand-build a figure.
+- **No credits on the slides.** Never add a "Credits" slide, a source line or a licence line to any slide image. The art credit and CC BY-SA note live in `caption.txt` (the builder writes it); the user pastes the caption. `sources` on a takeaway slide may name textbooks the claims were checked against, never art or licences. Use the last slide for something useful instead: the takeaway and one call to action, or a "good to know" slide (a common mistake, a limit of the drawing, what to read next).
+- Keep on-slide wording human: "Simplified illustration" is fine; file names, licence codes, tool names and URLs are not.
+
 ## Copy rules
 
 - Write for the audience named in the brief. Plain words first, the proper term in brackets (for example "turning the palm up (supination)"). Say why a fact matters.

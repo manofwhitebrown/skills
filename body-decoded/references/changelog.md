@@ -1,5 +1,10 @@
 # Changelog
 
+## Part 5: see-through exercise figure, no on-slide credits, lean prompt
+- New `scripts/mannequin.py`: one tested, see-through side-view figure (squat, deadlift, curl, overhead press, push-up) with ghost frames, joint angles, to-scale equipment and muscle spindles that lengthen and shorten with the pose. 94 new checks in `selftest.py` (370 total). Docs: `references/exercise-figure.md`; example: `assets/art-example-squat.py` used in `assets/example-quads.json`.
+- Credits moved off the slides: no Credits slide, no source or licence footer. The credit stays in `caption.txt`. Rule added to SKILL.md.
+- The 120 KB v2.5 super prompt is archived in `archive/`; the live prompt is now a short core that points at this skill. Self-scoring gate removed in favour of the automated checks plus a written defect list.
+
 ## Second-pass technical audit
 
 1. **Hook validation** (`strategy.py`): exactly 10 candidates; at least 4 distinct valid hook types; integer 1-5 scores for clarity, curiosity, specificity and relevance (strings, booleans, fractions, missing and unknown keys rejected); no duplicates; no banned phrase or over-14-word candidate; the cover hook must be one of the candidates; `brief.hook_type` must equal the chosen candidate's type; the chosen hook must be the top scorer (ties to specificity) unless `brief.hook_override_reason` is set. All failures, not notes.
